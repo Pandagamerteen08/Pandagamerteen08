@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="#what-im-doing-right-now"><img alt="Status: learning" src="https://img.shields.io/badge/STATUS-LEARNING-FFB020?style=flat-square&labelColor=16191F"></a>
-  <a href="#featured-work"><img alt="Status: building" src="https://img.shields.io/badge/STATUS-BUILDING-B6F542?style=flat-square&labelColor=16191F"></a>
+  <a href="#the-work-honestly"><img alt="Status: learning" src="https://img.shields.io/badge/STATUS-LEARNING-FFB020?style=flat-square&labelColor=16191F"></a>
+  <a href="#the-work-honestly"><img alt="Status: building" src="https://img.shields.io/badge/STATUS-BUILDING-B6F542?style=flat-square&labelColor=16191F"></a>
   <img alt="Not available for hire" src="https://img.shields.io/badge/AVAILABILITY-NOT%20FOR%20HIRE-8D99AB?style=flat-square&labelColor=16191F">
 </p>
 
@@ -30,10 +30,12 @@
 <p align="center"><sub>Independent studio work, learning in public, and an honest status line on every project below.</sub></p>
 
 <p align="center">
-  <a href="#featured-work"><kbd>Work</kbd></a> ·
+  <a href="#the-work-honestly"><kbd>Work</kbd></a> ·
+  <a href="#straight-answers"><kbd>Answers</kbd></a> ·
   <a href="#next-step-studios"><kbd>Studio</kbd></a> ·
   <a href="#tools-i-actually-use"><kbd>Stack</kbd></a> ·
   <a href="#github-in-numbers"><kbd>Stats</kbd></a> ·
+  <a href="#recent-writing"><kbd>Writing</kbd></a> ·
   <a href="#where-to-find-me"><kbd>Links</kbd></a> ·
   <a href="#contact"><kbd>Contact</kbd></a>
 </p>
@@ -44,15 +46,18 @@
 
 I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-Studios-Official)** — a small independent studio for games, tools and the software around them. It is one operator, a handful of friends who help when they can, and a lot of unfinished work that I would rather show honestly than dress up.
 
-I came to this the slow way. I'm **early** — Python is where I'm putting the hours, and everything else is being picked up around it. So the projects here are described by what actually runs, not by what I intend to build. When something is a draft, it says draft. When something only works on my own machine, it says that too.
+What exists today is narrow on purpose: one private Discord bot, the website that documents it, and the policy set that keeps both honest. There is no product for sale, no release to download and no user count to quote, so none of those things appear here.
 
-The through-line is simple: understand the thing before shipping it, write down what broke, and take the next step smaller than I'd like. That is the whole method.
+I came to this the slow way. **Python is where I'm putting the hours**, and everything else — the web, the 3D tools, the writing — is being picked up around it. That is why the projects below are described by what actually runs rather than by what I intend to build.
 
-**I'm not available for freelance work or employment right now.** The studio is the work, and it needs the hours more than a second commitment does.
+The method is the same every time: understand the thing, build the smallest version that can be wrong, write down what broke, then take the next step smaller than I would like.
+
+> [!IMPORTANT]
+> **I'm not available for freelance work or employment.** The studio is the work, and it needs the hours more than a second commitment does.
 
 **How I work**
 
-- **Small steps, written down.** Every change gets a note in the devlog — what I tried, what broke, what I changed. The record is the point, not a marketing extra.
+- **Small steps, written down.** Every change gets a devlog entry — what I tried, what broke, what I changed. The record is the point, not a marketing extra.
 - **Say what runs.** A feature is described by what it does on a real machine, never by what it is meant to do eventually.
 - **Credit is not optional.** Anyone who contributes gets named once the roster is confirmed. Work that is not mine is linked, not reposted.
 
@@ -66,41 +71,16 @@ The through-line is simple: understand the thing before shipping it, write down 
   </picture>
 </p>
 
-## What I'm doing right now
+## The work, honestly
 
-Four things have my attention. Everything else is waiting its turn.
+Four things have my attention. Everything else is waiting its turn, and nothing below is described as finished unless it is.
 
-| | Focus | Where it actually stands |
+| Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
-| 🤖 | **Next Step Bot** | Discord tooling for the studio's own server — applications, staff review, tickets, announcements, admin. Runs against a local test build and is tested on one server. Private by design: no public install, no invite link, no release. |
-| 🌐 | **Studio website** | Live at [next-step-studios-official.github.io](https://next-step-studios-official.github.io). Astro 5, static output, hand-written CSS, self-hosted fonts, no analytics. Policies, commands, modules, devlog and downloads all live here. |
-| 📄 | **Bot policy documentation** | Seven documents at **v0.2.0**, published as drafts that are deliberately *not yet in force*. Written first so the bot's data handling is decided before the code hardens around it. |
-| 💬 | **Discord server** | Channels, roles and onboarding for the community the studio is built around. Being shaped slowly, in public, with the people already there. |
-
-<details>
-<summary><b>What "in development" means here</b></summary>
-
-<br>
-
-I use a small, boring vocabulary so nobody has to guess:
-
-- **Implemented, verification ongoing** — the feature exists and runs, but storage, permissions, cleanup and failure handling have not been confirmed end to end.
-- **Partial** — some of it works; the rest is not wired up yet.
-- **Draft** — written, published for feedback, not in force and not a claim of compliance.
-- **Not public** — built for one server or one machine, and staying that way.
-
-Nothing on this profile is described as finished unless it is finished.
-
-</details>
-
-## Featured work
-
-| Project | Status | What it is | Links |
-| :-- | :-- | :-- | :-- |
-| **Next Step Bot** | `In development` | A private Discord bot for one community server: staff applications, support tickets, announcements and administration. Runs locally, tested against a single server, not installable elsewhere. | [Project page](https://next-step-studios-official.github.io/projects/next-step-bot) · [Commands](https://next-step-studios-official.github.io/commands) · [Modules](https://next-step-studios-official.github.io/modules) |
-| **Next Step Studios website** | `Live` | The studio's public home: projects, devlog, policies, command reference and downloadable documents. A static Astro build with a browser-only assistant, no tracking, and a separate contact service. | [Live site](https://next-step-studios-official.github.io) · [Source](https://github.com/Next-Step-Studios-Official/Next-Step-Studios-Official.github.io) |
-| **Bot policy documentation** | `Active — drafts` | Terms, privacy, acceptable use, community guidelines, moderation, data retention and security — seven documents at v0.2.0, mirrored from the site into a readable repository. | [Repository](https://github.com/Next-Step-Studios-Official/bot-documentation) · [Published policies](https://next-step-studios-official.github.io/policies) |
-| **Next Step Studios community** | `Active` | The Discord server where the studio talks to the people using what it makes — support tickets, announcements and development notes. | [Join](https://discord.gg/vH5UFagYuE) |
+| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for the studio's own server — staff applications, support tickets, announcements, configuration and logging. It runs against a local build and is tested on one real server. Moderation and ban appeals are not built. Ticket transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
+| **[The studio website](https://next-step-studios-official.github.io)** | `Live` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. |
+| **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `Drafts · v0.2.0` | Eleven public documents: seven for the bot, four for the website. Published in full with version numbers, revision history and downloads. None is in force, and none claims legal review. Writing them first was deliberate. |
+| **[The Discord server](https://discord.gg/vH5UFagYuE)** | `Active` | Channels, roles and a ticket flow for the community the studio is built around. Shaped slowly, in public, with the people already there. |
 
 <details>
 <summary><b>Why there are no personal repositories listed here</b></summary>
@@ -108,6 +88,66 @@ Nothing on this profile is described as finished unless it is finished.
 <br>
 
 I keep a few personal experiments on this account. They are not featured, linked or described, because most are half-finished and none of them are what I want to be judged on. If one becomes worth showing, it will appear here with a real status line — not before.
+
+</details>
+
+## Straight answers
+
+The questions people actually ask, answered the way the site answers them: with what is true today.
+
+<details>
+<summary><b>Is the bot public? Can I add it to my server?</b></summary>
+
+<br>
+
+No. It is built for one community server, it is not listed on any bot directory, and there is no invite link for it anywhere. One will not be added until the release checklist is actually finished — not "nearly finished".
+
+The [project page](https://next-step-studios-official.github.io/projects/next-step-bot) lists each area and its real state, including the parts marked planned.
+
+</details>
+
+<details>
+<summary><b>Can I see the bot's source code?</b></summary>
+
+<br>
+
+Not at the moment — that repository is private. What is public is the [policy set](https://next-step-studios-official.github.io/policies), the [documentation mirror](https://github.com/Next-Step-Studios-Official/bot-documentation), and the [website's own source](https://github.com/Next-Step-Studios-Official/Next-Step-Studios-Official.github.io). Internal material — the data register, release checklist, security policy and incident response — stays internal.
+
+</details>
+
+<details>
+<summary><b>What data does the bot store about me?</b></summary>
+
+<br>
+
+The [Privacy Policy](https://next-step-studios-official.github.io/policies/bot/privacy) lists every category: ticket records, application records, staff profiles, suggestions, and moderation and audit records. The [Data Retention Policy](https://next-step-studios-official.github.io/policies/bot/data-retention) says how long each one lasts and how deletion works. Both are drafts at v0.2.0, and both say so on the page.
+
+</details>
+
+<details>
+<summary><b>Does the website track me?</b></summary>
+
+<br>
+
+No. There is no analytics, no advertising, no tracking cookie, and no font or script loaded from a third party. The contact form stores only what you type into it, so the message can be answered. The [website privacy notice](https://next-step-studios-official.github.io/policies/website/privacy) lists exactly what is kept, where, and how to have it deleted.
+
+</details>
+
+<details>
+<summary><b>Why are the policies still drafts?</b></summary>
+
+<br>
+
+Because most of them have not been through a legal review, and calling them final would claim something that is not true. Two of the website documents describe the published site and are marked current; the rest carry their own draft versions. Every document is published in full and downloadable, and the bot set is mirrored to GitHub so every change stays visible.
+
+</details>
+
+<details>
+<summary><b>Why do some commands say "not verified"?</b></summary>
+
+<br>
+
+Because the code exists but the behaviour has not been exercised end to end. The [command reference](https://next-step-studios-official.github.io/commands) and the module map mark those cases instead of quietly presenting them as finished. Anything that does not exist yet is labelled planned.
 
 </details>
 
@@ -137,17 +177,15 @@ It is a small studio on purpose. A few friends help — art, testing, opinions, 
   <a href="https://next-step-studios-official.github.io/team"><img alt="Team" src="https://img.shields.io/badge/Read-Who%20contributes-8D99AB?style=flat-square&labelColor=16191F"></a>
 </p>
 
-## Screenshots
-
-There are no published screenshots yet, and I would rather show an empty slot than a mock-up pretending to be one. These fill in as the work is ready to be seen.
-
-| Slot | Subject | State |
-| :-- | :-- | :-- |
-| 01 | Next Step Bot — ticket panel and staff review flow | `Awaiting screenshot` |
-| 02 | Studio website — home page, dark theme | `Awaiting screenshot` |
-| 03 | Studio website — policy page and command reference | `Awaiting screenshot` |
-
 ## Tools I actually use
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=dark&perline=8">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=light&perline=8">
+    <img src="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=dark&perline=8" alt="Python, HTML, CSS, JavaScript, Git, GitHub, SQLite, Blender" width="400">
+  </picture>
+</p>
 
 Two tiers only. Anything I have stopped using has been removed rather than left in to look wider than I am.
 
@@ -182,6 +220,16 @@ A gallery built for real renders, currently empty. Every tile below is a slot, n
 | 03 | Lighting study — single-source interior | `No render yet` |
 
 When these fill in, each tile gets the render, the tool used, and the honest note about what is wrong with it.
+
+## Screenshots
+
+There are no published screenshots yet, and I would rather show an empty slot than a mock-up pretending to be one. These fill in as the work is ready to be seen.
+
+| Slot | Subject | State |
+| :-- | :-- | :-- |
+| 01 | Next Step Bot — ticket panel and staff review flow | `Awaiting screenshot` |
+| 02 | Studio website — home page, dark theme | `Awaiting screenshot` |
+| 03 | Studio website — policy page and command reference | `Awaiting screenshot` |
 
 <br>
 
@@ -228,20 +276,30 @@ When these fill in, each tile gets the render, the tool used, and the honest not
   </picture>
 </p>
 
-<sub>These three images come from third-party services and a scheduled workflow. If one does not load, the real numbers are always at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08) — nothing important lives only in a card.</sub>
+<sub>Two stats cards come from a third-party service; the snake is generated by the workflow in this repository. If one does not load, the real numbers are always at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08) — nothing important lives only in a card.</sub>
 
 </details>
 
-## Devlog
+## Recent writing
 
-I write the work down as it happens: what I tried, what broke, and what I changed. The devlog is the most honest record of progress the studio has.
+The devlog is the most honest record the studio has: what changed, why, and what it cost. These are the latest six entries, newest first.
 
-| | Entry point | What is there |
+| Date | Entry | What it was about |
 | :-- | :-- | :-- |
-| 📓 | [Devlog](https://next-step-studios-official.github.io/devlog) | Six written entries, newest first — the site, the policy writing, the brand, release readiness. |
-| 🗺️ | [Roadmap](https://next-step-studios-official.github.io/roadmap) | What is next, with statuses rather than dates. |
-| 🧾 | [Changelog](https://next-step-studios-official.github.io/changelog) | What actually changed, and when. |
-| ▶️ | Latest video | `No video published yet` — when one goes up it will appear here, not be promised in advance. |
+| 23 Nov 2026 | **[Two sets, one record](https://next-step-studios-official.github.io/devlog/two-sets-one-record)** | The policy shelf described the bot only. It now holds two sets — seven bot documents and four website documents — and the rest of the site stopped pretending otherwise. |
+| 22 Nov 2026 | **[One page for the brand](https://next-step-studios-official.github.io/devlog/one-page-for-the-brand)** | Press kit, brand rules and mark archive were three addresses for the same files. Merged into one page at `/press`, with the old addresses still working. |
+| 21 Nov 2026 | **[The logo stops pretending to be a white square](https://next-step-studios-official.github.io/devlog/the-live-edition)** | The mark is cut out, published at four sizes in three formats, and given an archive — because a logo trapped on a white tile is not a brand asset. |
+| 19 Nov 2026 | **[Starting the studio website](https://next-step-studios-official.github.io/devlog/starting-the-website)** | Why the site exists: one authoritative place for the studio, the projects and the policies, with almost nothing to maintain and nothing that can collect information. |
+| 14 Nov 2026 | **[What release readiness actually means here](https://next-step-studios-official.github.io/devlog/release-readiness)** | The release checklist is mostly unticked, and the honest answer to "is the bot ready?" is no — for three specific, listed reasons. |
+| 07 Nov 2026 | **[Writing the rules before the product](https://next-step-studios-official.github.io/devlog/writing-the-rules-first)** | Seven public policies and a set of internal registers, written before the bot is treated as finished, all at v0.2.0 and all still drafts. |
+
+<p>
+  <a href="https://next-step-studios-official.github.io/devlog"><img alt="All devlog entries" src="https://img.shields.io/badge/Read-All%20devlog%20entries-FFB020?style=flat-square&labelColor=16191F"></a>
+  <a href="https://next-step-studios-official.github.io/changelog"><img alt="Changelog" src="https://img.shields.io/badge/Read-Changelog-B6F542?style=flat-square&labelColor=16191F"></a>
+  <a href="https://next-step-studios-official.github.io/roadmap"><img alt="Roadmap" src="https://img.shields.io/badge/Read-Roadmap-8D99AB?style=flat-square&labelColor=16191F"></a>
+</p>
+
+**Video:** `Nothing published yet` — when something goes up it will appear here, not be promised in advance.
 
 ## Where to find me
 
@@ -277,7 +335,18 @@ My personal Steam, Nexus Mods, CurseForge, itch.io and personal YouTube accounts
 **Community:** [Discord](https://discord.gg/vH5UFagYuE) — support happens in the ticket channel, where it can actually be tracked.
 **Business enquiries:** the same email. It is read by one person, so a reply may take a few days.
 
-Please don't send passwords, tokens or account credentials. No legitimate request needs them.
+For a privacy request, use the subject line **Privacy Request**, include your Discord user ID, and say whether you are asking for access, correction or deletion. Never send passwords, bot tokens, API keys or account credentials — no legitimate request requires them.
+
+## Colophon
+
+A note on how this page is built, because the constraints shaped it.
+
+GitHub strips scripts from READMEs, so the banner, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
+
+- **Weight:** about 28 KB for all six SVGs, plus a 31 KB snake that regenerates daily.
+- **Fallbacks:** every image has alt text that states what the image says, so the page reads correctly with images off or blocked.
+- **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
+- **No JavaScript, no build step, no dependency.** The snake is the only generated file, and the workflow that makes it is in this repository.
 
 <br>
 
