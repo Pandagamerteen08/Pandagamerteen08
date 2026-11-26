@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Candler Shaw, founder and operator of Next Step Studios">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0C10"/>
+      <stop offset="1" stop-color="#12161D"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB020" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFB020" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#B6F542" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB020"/>
+      <stop offset="0.6" stop-color="#B6F542"/>
+      <stop offset="1" stop-color="#B6F542" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0.05" r="0.95">
+      <stop offset="0" stop-color="#FFB020" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFB020" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#8FA0B5" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="210" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="210" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="210" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="209" rx="13.5" fill="none" stroke="#252A33"/>
+
+  <rect x="40" y="40" width="18" height="2" fill="#FFB020"/>
+  <rect x="40" y="40" width="2" height="18" fill="#FFB020"/>
+  <rect x="842" y="168" width="18" height="2" fill="#B6F542"/>
+  <rect x="858" y="152" width="2" height="18" fill="#B6F542"/>
+
+  <text x="48" y="88" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="40" font-weight="600" letter-spacing="4.5" fill="#F2F5F9">CANDLER SHAW</text>
+
+  <text x="50" y="118" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace" font-size="12.5" letter-spacing="3.2" fill="#8B97A8">FOUNDER &amp; OPERATOR · NEXT STEP STUDIOS</text>
+
+  <text x="50" y="150" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace" font-size="15" letter-spacing="0.6" fill="#B6F542">@Pandagamerteen08</text>
+
+  <rect x="48" y="168" width="300" height="2" rx="1" fill="url(#rule)">
+    <animate attributeName="width" values="90;340;90" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect y="206" width="220" height="2" fill="url(#sweep)">
+    <animate attributeName="x" values="-220;900" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="830" cy="62" r="3.2" fill="#FFB020">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
