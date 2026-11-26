@@ -12,6 +12,10 @@
 | `assets/divider-dark.svg` | New | Animated section divider. |
 | `assets/divider-light.svg` | New | Light-mode variant. |
 | `.github/workflows/snake.yml` | New | Generates the contribution snake into an `output` branch. |
+| `assets/banner-{dark,light}.svg` | Rebuilt | Blueprint header carrying the real studio mark on a cream plate. |
+| `assets/board-{dark,light}.svg` | New | Project status board — four cards, honest statuses, no invented numbers. |
+| `handoff/patches/site-palette.patch` | New | Verified patch that moves the website to amber/acid green. See `07-palette-migration.md`. |
+| `handoff/preview/*.png` | New | Rendered previews of the banner and board in both themes. |
 
 **Committed and pushed:** `55f66ff` (README, assets, workflow) and `1b5dcc1` (devlog, answers, colophon). The snake workflow ran on first dispatch and published both images to the `output` branch. The GitHub profile — name, bio, website, company, X handle — and this repository's description, homepage and topics were filled in through the connected account.
 

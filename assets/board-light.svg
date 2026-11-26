@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Project status board: Next Step Bot in development, studio website live, policy documents draft v0.2.0, Discord server active">
+  <defs>
+    <linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF8F1"/><stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="14" fill="url(#bgl)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" fill="none" stroke="#E2D8C2"/>
+
+  <text x="28" y="38" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9.5" letter-spacing="2.6" fill="#7A7466">WORK IN PROGRESS</text>
+  <rect x="196" y="33" width="976" height="1" fill="#EDE4D2"/>
+  <text x="1172" y="38" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9.5" letter-spacing="2.2" fill="#7A7466">NOVEMBER 2026</text>
+
+  <g>
+      <rect x="28" y="58" width="274" height="212" rx="12" fill="#FFFFFF"/>
+      <rect x="28.5" y="58.5" width="273" height="211" rx="11.5" fill="none" stroke="#E2D8C2"/>
+      <rect x="29" y="58" width="272" height="2" rx="1" fill="#B45309" opacity="0.85"/>
+      <rect x="46" y="76" width="128" height="21" rx="10.5" fill="#B45309" fill-opacity="0.1" stroke="#B45309" stroke-opacity="0.38"/>
+      <circle cx="58" cy="86.5" r="3" fill="#B45309"/>
+      <text x="68" y="90" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.5" fill="#B45309">IN DEVELOPMENT</text>
+      <text x="46" y="128" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2" fill="#14160F">Next Step Bot</text>
+      <text x="46" y="147" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#7A7466">python · discord.py · sqlite</text>
+      <rect x="46" y="162" width="238" height="1" fill="#EDE4D2"/>
+      <text x="46" y="184" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Runs against a local build.</text>
+      <text x="46" y="201" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">One server. Not installable.</text>
+      <text x="284" y="250" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="#7A7466">01</text>
+    </g>
+    <g>
+      <rect x="318" y="58" width="274" height="212" rx="12" fill="#FFFFFF"/>
+      <rect x="318.5" y="58.5" width="273" height="211" rx="11.5" fill="none" stroke="#E2D8C2"/>
+      <rect x="319" y="58" width="272" height="2" rx="1" fill="#4D7C0F" opacity="0.85"/>
+      <rect x="336" y="76" width="128" height="21" rx="10.5" fill="#4D7C0F" fill-opacity="0.1" stroke="#4D7C0F" stroke-opacity="0.38"/>
+      <circle cx="348" cy="86.5" r="3" fill="#4D7C0F"/>
+      <text x="358" y="90" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.5" fill="#4D7C0F">LIVE</text>
+      <text x="336" y="128" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2" fill="#14160F">Studio Website</text>
+      <text x="336" y="147" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#7A7466">astro 5 · static · github pages</text>
+      <rect x="336" y="162" width="238" height="1" fill="#EDE4D2"/>
+      <text x="336" y="184" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Every route pre-rendered.</text>
+      <text x="336" y="201" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">No accounts. No analytics.</text>
+      <text x="574" y="250" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="#7A7466">02</text>
+    </g>
+    <g>
+      <rect x="608" y="58" width="274" height="212" rx="12" fill="#FFFFFF"/>
+      <rect x="608.5" y="58.5" width="273" height="211" rx="11.5" fill="none" stroke="#E2D8C2"/>
+      <rect x="609" y="58" width="272" height="2" rx="1" fill="#B45309" opacity="0.85"/>
+      <rect x="626" y="76" width="128" height="21" rx="10.5" fill="#B45309" fill-opacity="0.1" stroke="#B45309" stroke-opacity="0.38"/>
+      <circle cx="638" cy="86.5" r="3" fill="#B45309"/>
+      <text x="648" y="90" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.5" fill="#B45309">DRAFT · V0.2.0</text>
+      <text x="626" y="128" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2" fill="#14160F">Policy Documents</text>
+      <text x="626" y="147" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#7A7466">11 documents · 7 bot + 4 site</text>
+      <rect x="626" y="162" width="238" height="1" fill="#EDE4D2"/>
+      <text x="626" y="184" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Published in full, versioned.</text>
+      <text x="626" y="201" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Not in force. No legal review.</text>
+      <text x="864" y="250" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="#7A7466">03</text>
+    </g>
+    <g>
+      <rect x="898" y="58" width="274" height="212" rx="12" fill="#FFFFFF"/>
+      <rect x="898.5" y="58.5" width="273" height="211" rx="11.5" fill="none" stroke="#E2D8C2"/>
+      <rect x="899" y="58" width="272" height="2" rx="1" fill="#4D7C0F" opacity="0.85"/>
+      <rect x="916" y="76" width="128" height="21" rx="10.5" fill="#4D7C0F" fill-opacity="0.1" stroke="#4D7C0F" stroke-opacity="0.38"/>
+      <circle cx="928" cy="86.5" r="3" fill="#4D7C0F"/>
+      <text x="938" y="90" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.5" fill="#4D7C0F">ACTIVE</text>
+      <text x="916" y="128" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2" fill="#14160F">Discord Server</text>
+      <text x="916" y="147" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1" fill="#7A7466">channels · roles · tickets</text>
+      <rect x="916" y="162" width="238" height="1" fill="#EDE4D2"/>
+      <text x="916" y="184" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Support lives in tickets.</text>
+      <text x="916" y="201" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="9" letter-spacing="0.4" fill="#5A5445">Public invite. Small on purpose.</text>
+      <text x="1154" y="250" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="#7A7466">04</text>
+    </g>
+
+  <rect x="28" y="292" width="1144" height="1" fill="#EDE4D2"/>
+  <text x="28" y="308" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.4" fill="#7A7466">STATUS DESCRIBES WHAT RUNS TODAY · NOT WHAT IS PLANNED</text>
+  <text x="1172" y="308" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="8.5" letter-spacing="1.4" fill="#7A7466">NEXT STEP STUDIOS</text>
+</svg>

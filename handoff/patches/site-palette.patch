@@ -1,0 +1,61 @@
+diff --git a/src/styles/global.css b/src/styles/global.css
+index 097df52..0bea950 100644
+--- a/src/styles/global.css
++++ b/src/styles/global.css
+@@ -61,8 +61,9 @@ hr {
+ 
+ /* ---------------------------------------------------------------------------
+    Design tokens
+-   Near-black base, one electric-blue accent, violet secondary, magenta reserved
+-   for rare highlights. Everything else is a neutral.
++   Near-black base, one amber accent, acid-green secondary, a warm orange reserved
++   for rare highlights. Everything else is a neutral. The profile README uses the
++   same pair, so the two never drift apart again.
+ --------------------------------------------------------------------------- */
+ :root {
+   --color-bg: #07080b;
+@@ -76,10 +77,10 @@ hr {
+   --color-ink: #e9eef7;
+   --color-ink-dim: #b7c1d1;
+   --color-muted: #8d99ab;
+-  --color-accent: #4d8dff;
+-  --color-accent-soft: #8fb6ff;
+-  --color-violet: #a78bfa;
+-  --color-magenta: #ff64d8;
++  --color-accent: #ffb020;
++  --color-accent-soft: #ffcf7a;
++  --color-violet: #b6f542;
++  --color-magenta: #ff7a45;
+ 
+   --font-display: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+@@ -361,8 +362,8 @@ hr {
+   box-shadow: 0 0 7px currentColor;
+ }
+ .status--dev,
+-.status--info { color: #8fb6ff; background: rgba(77, 141, 255, 0.08); border-color: rgba(143, 182, 255, 0.32); }
+-.status--prototype { color: #b9a6ff; background: rgba(167, 139, 250, 0.08); border-color: rgba(167, 139, 250, 0.32); }
++.status--info { color: #ffcf7a; background: rgba(255, 176, 32, 0.08); border-color: rgba(255, 207, 122, 0.32); }
++.status--prototype { color: #b6f542; background: rgba(182, 245, 66, 0.08); border-color: rgba(182, 245, 66, 0.32); }
+ .status--testing { color: #7ee0c0; background: rgba(45, 212, 168, 0.07); border-color: rgba(126, 224, 192, 0.3); }
+ .status--planned { color: #9aa6ba; background: rgba(154, 166, 186, 0.07); border-color: rgba(154, 166, 186, 0.28); }
+ .status--hold { color: #ffb27a; background: rgba(255, 178, 122, 0.07); border-color: rgba(255, 178, 122, 0.3); }
+diff --git a/src/styles/theme.css b/src/styles/theme.css
+index 8caed7a..c3a9bcc 100644
+--- a/src/styles/theme.css
++++ b/src/styles/theme.css
+@@ -55,10 +55,10 @@ html[data-theme='light'] {
+   --color-ink: #101520;
+   --color-ink-dim: #333e4f;
+   --color-muted: #5a6678;
+-  --color-accent: #1a5cd0;
+-  --color-accent-soft: #10489f;
+-  --color-violet: #6743d1;
+-  --color-magenta: #b02a94;
++  --color-accent: #b45309;
++  --color-accent-soft: #8a3f07;
++  --color-violet: #3f6212;
++  --color-magenta: #a63a12;
+ }
+ 
+ /* Decoration that was tuned for a near-black page ------------------------- */

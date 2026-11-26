@@ -73,7 +73,15 @@ The method is the same every time: understand the thing, build the smallest vers
 
 ## The work, honestly
 
-Four things have my attention. Everything else is waiting its turn, and nothing below is described as finished unless it is.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg">
+    <img src="./assets/board-light.svg" alt="Project status board: Next Step Bot in development, studio website live, policy documents draft v0.2.0, Discord server active" width="1200">
+  </picture>
+</p>
+
+Four things have my attention. Everything else is waiting its turn, and nothing below is described as finished unless it is. The board above is a picture of the table below, so nothing is lost if images do not load.
 
 | Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
@@ -341,9 +349,12 @@ For a privacy request, use the subject line **Privacy Request**, include your Di
 
 A note on how this page is built, because the constraints shaped it.
 
-GitHub strips scripts from READMEs, so the banner, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
+GitHub strips scripts from READMEs, so the banner, the status board, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
 
-- **Weight:** about 28 KB for all six SVGs, plus a 31 KB snake that regenerates daily.
+The banner carries the real studio mark. It is embedded as a data URI inside the SVG, quantised down to 144px wide, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
+
+- **Weight:** about 51 KB for all eight SVGs, plus a 31 KB snake that regenerates daily.
+- **One palette:** amber and acid green here, and the same two tokens on the website, so there is no second accent system to keep in sync by eye.
 - **Fallbacks:** every image has alt text that states what the image says, so the page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
 - **No JavaScript, no build step, no dependency.** The snake is the only generated file, and the workflow that makes it is in this repository.
