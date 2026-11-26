@@ -4,7 +4,7 @@
 
 | File | State | Notes |
 | --- | --- | --- |
-| `README.md` | **Replaced** | The old 3,278-line file is gone. New profile README, ~230 lines, every claim traceable to something that exists. |
+| `README.md` | **Replaced** | The old 3,278-line file is gone. New profile README, 371 lines, every claim traceable to something that exists. |
 | `assets/banner-dark.svg` | New | Self-hosted animated header, dark mode. |
 | `assets/banner-light.svg` | New | Same header, light mode. |
 | `assets/typing-dark.svg` | New | Self-hosted typewriter tagline (SMIL, no JavaScript, no third-party service). |
@@ -13,7 +13,7 @@
 | `assets/divider-light.svg` | New | Light-mode variant. |
 | `.github/workflows/snake.yml` | New | Generates the contribution snake into an `output` branch. |
 
-Nothing else in the repository was touched, and nothing was committed.
+**Committed and pushed:** `55f66ff` (README, assets, workflow) and `1b5dcc1` (devlog, answers, colophon). The snake workflow ran on first dispatch and published both images to the `output` branch. The GitHub profile — name, bio, website, company, X handle — and this repository's description, homepage and topics were filled in through the connected account.
 
 ## Order of work
 
@@ -101,6 +101,14 @@ Stop here before adding any of them back:
 
 ## Verification status
 
-Checked: every SVG parses as XML; all 40+ links point at destinations that exist (site routes, repositories, social accounts you supplied); the README renders with images off because every image has alt text and every section has words.
+Checked against GitHub itself, not just locally:
 
-Not checked: light/dark rendering on the live profile page, the snake image (it does not exist until the workflow runs), and the Discord invite's permanence setting. Those need your account, not a build.
+- Every SVG parses as XML and serves as `image/svg+xml`.
+- GitHub rewrote the relative `<picture>` `srcset` paths correctly — the light/dark switch works.
+- The live profile page contains every section: work, answers, studio, stack, stats, writing, links, contact, colophon.
+- The `[!IMPORTANT]` alert renders as GitHub's alert block.
+- Stats cards, top-languages card, eight Shields badges and the icon strip all return `200`, with query parameters intact through GitHub's camo proxy.
+- Both snakes exist on the `output` branch (31 KB each), so that image is no longer a 404.
+- All 18 site routes linked from the profile return `200`, including all six devlog entries.
+
+Not checked: the SVGs have not been viewed as rendered pixels (no rasteriser available here), so the banner's letter-spacing is verified as valid geometry, not approved visually. The Discord invite's permanence is a server setting in your account.
