@@ -4,14 +4,14 @@
       <stop offset="0" stop-color="#0B0E13"/><stop offset="1" stop-color="#0C1017"/>
     </linearGradient>
     <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
-      <path d="M80 0H0V80" fill="none" stroke="#222B38" stroke-width="1"/>
-      <path d="M16 0H0V16M32 0H0V32M48 0H0V48M64 0H0V64" fill="none" stroke="#191F28" stroke-width="1"/>
+      <path d="M0 80H80" fill="none" stroke="#222B38" stroke-width="1"/>
+      <path d="M0 16H80M0 32H80M0 48H80M0 64H80" fill="none" stroke="#191F28" stroke-width="1"/>
     </pattern>
     <clipPath id="clip"><rect width="880" height="322" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#clip)">
     <rect width="880" height="322" fill="url(#bg)"/>
-    <g opacity="0.45"><rect x="0" y="0" width="880" height="322" fill="url(#grid)"/></g>
+    <g opacity="0.6"><rect x="0" y="0" width="880" height="322" fill="url(#grid)"/></g>
   </g>
   <rect x="0.5" y="0.5" width="879" height="321" rx="13.5" fill="none" stroke="#232833"/>
 
