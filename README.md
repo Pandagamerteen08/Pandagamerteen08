@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-light.svg" alt="Candler Shaw — founder and operator of Next Step Studios, GitHub handle Pandagamerteen08" width="900">
+    <img src="./assets/banner-light.svg" alt="Profile sheet 001: Candler Shaw, founder and operator of Next Step Studios, GitHub handle Pandagamerteen08. Status: building in public. Not available for hire." width="880">
   </picture>
 </p>
 
@@ -10,7 +10,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg">
-    <img src="./assets/typing-light.svg" alt="learning Python, building Next Step Studios, one careful step at a time" width="790">
+    <img src="./assets/typing-light.svg" alt="learning Python, building Next Step Studios, one careful step at a time" width="880">
   </picture>
 </p>
 
@@ -27,14 +27,13 @@
   <a href="mailto:nextstepstudiosofficial.contact@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write%20to%20me-8D99AB?style=flat-square&labelColor=16191F&logo=gmail&logoColor=white"></a>
 </p>
 
-<p align="center"><sub>Independent studio work, learning in public, and an honest status line on every project below.</sub></p>
-
 <p align="center">
   <a href="#the-work-honestly"><kbd>Work</kbd></a> ·
+  <a href="#what-i-broke"><kbd>Build log</kbd></a> ·
   <a href="#straight-answers"><kbd>Answers</kbd></a> ·
   <a href="#next-step-studios"><kbd>Studio</kbd></a> ·
   <a href="#tools-i-actually-use"><kbd>Stack</kbd></a> ·
-  <a href="#github-in-numbers"><kbd>Stats</kbd></a> ·
+  <a href="#where-to-go-on-the-site"><kbd>Site map</kbd></a> ·
   <a href="#recent-writing"><kbd>Writing</kbd></a> ·
   <a href="#where-to-find-me"><kbd>Links</kbd></a> ·
   <a href="#contact"><kbd>Contact</kbd></a>
@@ -44,11 +43,11 @@
 
 ## The short version
 
-I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-Studios-Official)** — a small independent studio for games, tools and the software around them. It is one operator, a handful of friends who help when they can, and a lot of unfinished work that I would rather show honestly than dress up.
+I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-Studios-Official)** — an independent studio for games, tools and the software that connects them. One operator, a handful of friends who help when they can, and a lot of work that is better shown honestly than dressed up.
 
-What exists today is narrow on purpose: one private Discord bot, the website that documents it, and the policy set that keeps both honest. There is no product for sale, no release to download and no user count to quote, so none of those things appear here.
+Five things have my attention right now: a private Discord bot, a first-person game being built from scratch on the studio's own engine, the website that documents all of it, the policy set that keeps it honest, and the Discord server the whole thing exists for. Two of the five are live. None of them is finished, and none of them is for sale.
 
-I came to this the slow way. **Python is where I'm putting the hours**, and everything else — the web, the 3D tools, the writing — is being picked up around it. That is why the projects below are described by what actually runs rather than by what I intend to build.
+**Python is where I'm putting the hours**, and everything else — the web, the 3D tools, the writing — is being picked up around it. That is why the work below is described by what actually runs rather than by what it is meant to do eventually.
 
 The method is the same every time: understand the thing, build the smallest version that can be wrong, write down what broke, then take the next step smaller than I would like.
 
@@ -61,13 +60,23 @@ The method is the same every time: understand the thing, build the smallest vers
 - **Say what runs.** A feature is described by what it does on a real machine, never by what it is meant to do eventually.
 - **Credit is not optional.** Anyone who contributes gets named once the roster is confirmed. Work that is not mine is linked, not reposted.
 
+**At a glance**
+
+|  |  |
+| :-- | :-- |
+| **Who** | Candler Shaw — founder & operator |
+| **Studio** | Next Step Studios. Independent, one operator, a few credited helpers. Not a registered company. |
+| **Focus** | Python first: the bot, then the website and the documents around it. |
+| **Current** | Next Step Bot (local build) · Places Left Behind (engine work) |
+| **Available** | Not for hire. Not for freelance. |
+
 <br>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img src="./assets/divider-light.svg" alt="" width="1200">
+    <img src="./assets/divider-light.svg" alt="" width="880">
   </picture>
 </p>
 
@@ -77,15 +86,16 @@ The method is the same every time: understand the thing, build the smallest vers
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg">
-    <img src="./assets/board-light.svg" alt="Project status board: Next Step Bot in development, studio website live, policy documents draft v0.2.0, Discord server active" width="1200">
+    <img src="./assets/board-light.svg" alt="Project ledger: Next Step Bot in development, Places Left Behind in development, studio website live, policy documents draft v0.2.0, Discord server active." width="880">
   </picture>
 </p>
 
-Four things have my attention. Everything else is waiting its turn, and nothing below is described as finished unless it is. The board above is a picture of the table below, so nothing is lost if images do not load.
+Five things, in order of how much of my week they take. The ledger above is the same five rows as the table below, so nothing is lost if images do not load.
 
 | Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
-| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for the studio's own server — staff applications, support tickets, announcements, configuration and logging. It runs against a local build and is tested on one real server. Moderation and ban appeals are not built. Ticket transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
+| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements, configuration and logging. Applications, tickets, config and logging run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
+| **[Places Left Behind](https://next-step-studios-official.github.io/projects/places-left-behind)** | `In development` | A first-person 3D exploration and mystery game — abandoned places, evidence, photographs, no combat — built from scratch on the studio's own engine rather than on an off-the-shelf one. The engine and its systems are the current work. There is no playable build, no release date and no storefront, and the studies on the project page are labelled concept art rather than screenshots. |
 | **[The studio website](https://next-step-studios-official.github.io)** | `Live` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. |
 | **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `Drafts · v0.2.0` | Eleven public documents: seven for the bot, four for the website. Published in full with version numbers, revision history and downloads. None is in force, and none claims legal review. Writing them first was deliberate. |
 | **[The Discord server](https://discord.gg/vH5UFagYuE)** | `Active` | Channels, roles and a ticket flow for the community the studio is built around. Shaped slowly, in public, with the people already there. |
@@ -98,6 +108,18 @@ Four things have my attention. Everything else is waiting its turn, and nothing 
 I keep a few personal experiments on this account. They are not featured, linked or described, because most are half-finished and none of them are what I want to be judged on. If one becomes worth showing, it will appear here with a real status line — not before.
 
 </details>
+
+## What I broke
+
+The devlog is more useful when it records the mistakes than the features. Three entries from this month, in one line each:
+
+| Date | What was wrong | What it cost to fix |
+| :-- | :-- | :-- |
+| 21 Nov | A logo trapped on a white square — published as a flattened still rather than a mark. | Cut the mark out, published it at four sizes in three formats, and built an archive page so the old file stops being the reference. |
+| 22 Nov | Three separate addresses for the same brand files: press kit, brand rules, mark archive. | Merged them into one page at [`/press`](https://next-step-studios-official.github.io/press), and left the old addresses resolving so nothing 404s. |
+| 23 Nov | A policy shelf that quietly described one product when there were two. | Split it into two sets — seven bot documents, four website documents — then corrected every page that had assumed otherwise. |
+
+Each of those was a whole evening, none of them added a feature, and all three made the next change cheaper. That trade is the studio's actual process.
 
 ## Straight answers
 
@@ -120,6 +142,17 @@ The [project page](https://next-step-studios-official.github.io/projects/next-st
 <br>
 
 Not at the moment — that repository is private. What is public is the [policy set](https://next-step-studios-official.github.io/policies), the [documentation mirror](https://github.com/Next-Step-Studios-Official/bot-documentation), and the [website's own source](https://github.com/Next-Step-Studios-Official/Next-Step-Studios-Official.github.io). Internal material — the data register, release checklist, security policy and incident response — stays internal.
+
+</details>
+
+<details>
+<summary><b>What is Places Left Behind, and can I play it?</b></summary>
+
+<br>
+
+It is a first-person 3D exploration and mystery game: you explore abandoned places, photograph evidence and piece together what happened there. No combat, no score, no HUD clutter. It is being written from scratch on the studio's own engine rather than in an off-the-shelf one, which is why it is slow.
+
+You cannot play it yet. There is no build to download, no store page, no wishlist and no date. When there is, the [project page](https://next-step-studios-official.github.io/projects/places-left-behind) will say so at the top rather than in a footnote.
 
 </details>
 
@@ -150,34 +183,25 @@ Because most of them have not been through a legal review, and calling them fina
 
 </details>
 
-<details>
-<summary><b>Why do some commands say "not verified"?</b></summary>
-
-<br>
-
-Because the code exists but the behaviour has not been exercised end to end. The [command reference](https://next-step-studios-official.github.io/commands) and the module map mark those cases instead of quietly presenting them as finished. Anything that does not exist yet is labelled planned.
-
-</details>
-
 <br>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img src="./assets/divider-light.svg" alt="" width="1200">
+    <img src="./assets/divider-light.svg" alt="" width="880">
   </picture>
 </p>
 
 ## Next Step Studios
 
-**Founder & operator.** Next Step Studios is where the games, tools and experiments are meant to end up. Right now that means one Discord bot, the website that documents it, and the policies that keep both honest.
+**Founder & operator.** Next Step Studios is where the games, tools and experiments are meant to end up. Right now that is one Discord bot, one game in its engine phase, the website that documents both, and the policies that keep the whole thing honest.
 
 It is a small studio on purpose. A few friends help — art, testing, opinions, the occasional "that doesn't work" — and everyone who contributes gets credited once the roster is confirmed. There is no staff page full of invented roles.
 
 - **What it is:** an independent studio for games and software, run by one person, helped by a few.
 - **What it is not:** a registered company, a team of employees, or a product with customers. Nothing here is for sale.
-- **Where it is going:** games and tools, eventually. The bot and the website come first because they are the parts I can build correctly today.
+- **Where it is going:** the bot and the website first, because they are the parts that can be built correctly today. The game is the long one, and it is the reason the studio exists.
 
 <p>
   <a href="https://next-step-studios-official.github.io/about"><img alt="About the studio" src="https://img.shields.io/badge/Read-About%20the%20studio-FFB020?style=flat-square&labelColor=16191F"></a>
@@ -208,36 +232,45 @@ Two tiers only. Anything I have stopped using has been removed rather than left 
 | **Astro 5** | The studio site: static pages, content collections, zero client framework. |
 | **Git & GitHub** | Version control, issues, and GitHub Pages for the site. |
 
-**Learning**
+**On the bench this month**
 
-| Tool | Where I am with it |
-| :-- | :-- |
-| **JavaScript & TypeScript** | Reading it comfortably, writing it carefully. Enough to build the site's search and palette, not enough to claim fluency. |
-| **Blender** | Modelling and the beginnings of PBR material work. Nothing published yet. |
-| **Blockbench** | Low-poly and pixel-art models — the studio's visual style starts here. |
-| **GIMP** | Textures, icons and the unglamorous image work. |
+Not a skills list — a record of what is open on the other monitor, and how far it has actually got.
 
-## 3D & PBR work
-
-A gallery built for real renders, currently empty. Every tile below is a slot, not a claim.
-
-| Study | Subject | State |
+| Study | Why it is open | Where it has got to |
 | :-- | :-- | :-- |
-| 01 | PBR material study — worn painted metal | `No render yet` |
-| 02 | Low-poly prop set — studio kitbash | `No render yet` |
-| 03 | Lighting study — single-source interior | `No render yet` |
+| **Python** | The language everything else hangs off | Scripts and the bot's cogs; reading other people's code without panicking |
+| **JavaScript & TypeScript** | The site's own source and its search | Reading it comfortably, writing it carefully — not yet fluently |
+| **Blender** | 3D and PBR material work | Modelling, and the beginnings of materials; nothing published |
+| **Blockbench** | Low-poly and pixel-art models | Blocking out shapes; the studio's visual style starts here |
+| **GIMP** | Textures, icons, the unglamorous image work | Enough to stop outsourcing it |
 
-When these fill in, each tile gets the render, the tool used, and the honest note about what is wrong with it.
+## Visual work, not yet
 
-## Screenshots
-
-There are no published screenshots yet, and I would rather show an empty slot than a mock-up pretending to be one. These fill in as the work is ready to be seen.
+A gallery built for real renders, plus the screenshot slots the project pages still need. Every row below is a slot, not a claim — there are no mock-ups pretending to be screenshots on this page.
 
 | Slot | Subject | State |
 | :-- | :-- | :-- |
-| 01 | Next Step Bot — ticket panel and staff review flow | `Awaiting screenshot` |
-| 02 | Studio website — home page, dark theme | `Awaiting screenshot` |
-| 03 | Studio website — policy page and command reference | `Awaiting screenshot` |
+| 3D · 01 | PBR material study — worn painted metal | `No render yet` |
+| 3D · 02 | Low-poly prop set — studio kitbash | `No render yet` |
+| 3D · 03 | Lighting study — single-source interior | `No render yet` |
+| UI · 01 | Next Step Bot — ticket panel and staff review flow | `Awaiting screenshot` |
+| UI · 02 | Studio website — home page, dark theme | `Awaiting screenshot` |
+| UI · 03 | Studio website — policy page and command reference | `Awaiting screenshot` |
+
+When these fill in, each row gets the image, the tool used, and the honest note about what is wrong with it.
+
+## Where to go on the site
+
+A site with a page for almost everything is a maze. These six are the ones worth opening first, in the order most people want them.
+
+| Page | What is there | In six words |
+| :-- | :-- | :-- |
+| [`/projects`](https://next-step-studios-official.github.io/projects) | All five projects, each with its real state | Five projects, each with real status |
+| [`/devlog`](https://next-step-studios-official.github.io/devlog) | The build record, newest first | The build record, mistakes included |
+| [`/policies`](https://next-step-studios-official.github.io/policies) | Eleven documents, numbered and labelled | Eleven documents, every one labelled |
+| [`/commands`](https://next-step-studios-official.github.io/commands) | What exists, what is unverified | Commands that exist, gaps marked |
+| [`/now`](https://next-step-studios-official.github.io/now) | What has attention this month | What has attention this month |
+| [`/press`](https://next-step-studios-official.github.io/press) | The mark, the rules, the downloads | The mark, rules and downloads |
 
 <br>
 
@@ -245,7 +278,7 @@ There are no published screenshots yet, and I would rather show an empty slot th
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img src="./assets/divider-light.svg" alt="" width="1200">
+    <img src="./assets/divider-light.svg" alt="" width="880">
   </picture>
 </p>
 
@@ -261,7 +294,7 @@ There are no published screenshots yet, and I would rather show an empty slot th
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=FFB020&icon_color=B6F542&text_color=C9D3E0&include_all_commits=true&count_private=false">
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=B45309&icon_color=4D7C0F&text_color=333E4F&include_all_commits=true&count_private=false">
-      <img alt="GitHub statistics for Pandagamerteen08: total stars, commits, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=FFB020&icon_color=B6F542&text_color=C9D3E0&include_all_commits=true&count_private=false" width="470">
+      <img alt="GitHub statistics for Pandagamerteen08: stars, commits, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=FFB020&icon_color=B6F542&text_color=C9D3E0&include_all_commits=true&count_private=false" width="470">
     </picture>
   </a>
 </p>
@@ -271,7 +304,7 @@ There are no published screenshots yet, and I would rather show an empty slot th
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=0B0D12&title_color=FFB020&text_color=C9D3E0&langs_count=6">
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=B45309&text_color=333E4F&langs_count=6">
-      <img alt="Languages by repository: Python and Rust lead, followed by web work" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=0B0D12&title_color=FFB020&text_color=C9D3E0&langs_count=6" width="420">
+      <img alt="Languages by repository, as counted by GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=0B0D12&title_color=FFB020&text_color=C9D3E0&langs_count=6" width="420">
     </picture>
   </a>
 </p>
@@ -284,9 +317,19 @@ There are no published screenshots yet, and I would rather show an empty slot th
   </picture>
 </p>
 
-<sub>Two stats cards come from a third-party service; the snake is generated by the workflow in this repository. If one does not load, the real numbers are always at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08) — nothing important lives only in a card.</sub>
+<sub>Two cards come from a third-party service; the snake is generated by the workflow in this repository. If one does not load, the real numbers are always at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08) — nothing important lives only in a card.</sub>
 
 </details>
+
+## How this page is kept
+
+Nothing here updates itself, and nothing here is written in advance. The cadence is small and it is the whole of it:
+
+| What | When it changes |
+| :-- | :-- |
+| This README | When the work does. If a date in it looks old, nothing has changed — not that the page was abandoned. |
+| The contribution snake | Daily at 03:10 UTC, by the workflow in [`.github/workflows/snake.yml`](.github/workflows/snake.yml). |
+| The devlog | With each change to the studio, on the day it happens, mistakes included. |
 
 ## Recent writing
 
@@ -349,15 +392,17 @@ For a privacy request, use the subject line **Privacy Request**, include your Di
 
 A note on how this page is built, because the constraints shaped it.
 
-GitHub strips scripts from READMEs, so the banner, the status board, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
+GitHub strips scripts from READMEs, so the banner, the ledger, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
 
-The banner carries the real studio mark. It is embedded as a data URI inside the SVG, quantised down to 144px wide, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
+Every graphic is drawn on an 880-pixel canvas, which is roughly the width GitHub gives a README on a desktop. That is deliberate: an earlier version was drawn at 1200 and scaled down by the page, which shrank the smallest type to about six pixels and made the detail decorative. Now one SVG pixel is one CSS pixel, and the smallest label is 8px — still small, but meant to be read.
 
-- **Weight:** about 51 KB for all eight SVGs, plus a 31 KB snake that regenerates daily.
+The banner carries the real studio mark. It is embedded as a data URI inside the SVG, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
+
+- **Weight:** about 53 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself.
 - **One palette:** amber and acid green here, and the same two tokens on the website, so there is no second accent system to keep in sync by eye.
 - **Fallbacks:** every image has alt text that states what the image says, so the page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
-- **No JavaScript, no build step, no dependency.** The snake is the only generated file, and the workflow that makes it is in this repository.
+- **Type:** the SVGs ask for Space Grotesk and JetBrains Mono and fall back to the system's own UI and monospace faces, because a README image cannot fetch a font. The geometry leaves room for the widest fallback rather than assuming the nice one.
 
 <br>
 
@@ -365,7 +410,7 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img src="./assets/divider-light.svg" alt="" width="1200">
+    <img src="./assets/divider-light.svg" alt="" width="880">
   </picture>
 </p>
 
@@ -374,7 +419,7 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
 </p>
 
 <p align="center">
-  <sub>Currently: Next Step Bot in local development · the studio site is live · policies at v0.2.0 draft</sub><br>
+  <sub>Currently: Next Step Bot in local development · Places Left Behind in engine work · the site is live · policies at v0.2.0 draft</sub><br>
   <sub>Learning Python, one careful step at a time · Not available for hire</sub><br>
   <sub>© 2026 Candler Shaw · built under the name Next Step Studios</sub><br>
   <sub>Last updated November 2026</sub>
