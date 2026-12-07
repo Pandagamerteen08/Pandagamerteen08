@@ -345,7 +345,7 @@ The devlog is the most honest record the studio has: what changed, why, and what
 
 ## Where to find me
 
-One person, one studio, and a deliberate limit on how many places I appear.
+One person, one studio, and two lists — the accounts the studio runs, and the ones that are mine.
 
 | Platform | Where | Notes |
 | :-- | :-- | :-- |
@@ -360,16 +360,44 @@ One person, one studio, and a deliberate limit on how many places I appear.
 | **Facebook** | [Next Step Studios](https://www.facebook.com/share/1AHd4Ga2Kr/?mibextid=wwXIfr) | Studio page. |
 | **Roblox** | [Studio group](https://www.roblox.com/share/g/35922994) | Community group. |
 
+### Personal accounts
+
+The studio accounts above are public. These are mine, and each one goes on the page when its link is ready — a placeholder below means the account exists but its address is not published yet.
+
+| Platform | Where to find me |
+| :-- | :-- |
+| **Discord** | `YOUR-DISCORD-USER-ID` — add me as a friend, or send a direct message |
+| **Steam** | `YOUR-STEAM-LINK` |
+| **Nexus Mods** | `YOUR-NEXUS-LINK` |
+| **CurseForge** | `YOUR-CURSEFORGE-LINK` |
+| **itch.io** | `YOUR-ITCH-LINK` |
+| **YouTube** | `YOUR-YOUTUBE-LINK` |
+| **TikTok** | `YOUR-TIKTOK-LINK` |
+| **Reddit** | `YOUR-REDDIT-LINK` |
+| **Instagram** | Not public yet — personal accounts exist, none is public |
+
+<!--
+PERSONAL ACCOUNTS — SETUP. Delete this comment block when you are done.
+
+1. Discord is a numeric user ID, not a username, and a username on its own
+   cannot be clicked. The link form that opens your profile — with Add Friend
+   and Message on it — is https://discord.com/users/YOUR-ID
+   To copy your ID: Discord → Settings → Advanced → turn on Developer Mode,
+   then right-click your name → Copy User ID.
+2. For Steam, Nexus Mods, CurseForge, itch.io, YouTube, TikTok and Reddit,
+   paste the full profile URL and it becomes a link automatically.
+3. To leave an account off instead, delete its entire row — the line that
+   starts with | and ends with |. The table still renders correctly.
+4. Instagram needs no edit. Delete the row if you publish one, or replace
+   "Not public yet" with the link.
+5. Once every YOUR-… token is gone, delete this comment block and the
+   sentence above the table that mentions placeholders.
+
+Nothing else on the page points at this section, so deleting any of it cannot
+break the rest of the page.
+-->
+
 **Two handles, one person:** `08` on GitHub, Steam and Nexus — `8` on CurseForge, itch.io and YouTube. Same me; the second one is the older name, kept because the accounts are already there.
-
-<details>
-<summary><b>Personal accounts</b></summary>
-
-<br>
-
-My personal Steam, Nexus Mods, CurseForge, itch.io and personal YouTube accounts are not listed here yet. They will be added when I decide they should be public — not before. Until then, the studio links above are the only official ones, and anything claiming otherwise is not mine.
-
-</details>
 
 ## Contact
 
