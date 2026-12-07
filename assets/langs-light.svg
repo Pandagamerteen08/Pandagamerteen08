@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="Language sheet: writing now — Python, C#, SQL, JavaScript, HTML, CSS. Learning now — C#, C++, Java, Rust, Lua, GDScript, Bash. The README carries what each one is for.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="302" viewBox="0 0 880 302" role="img" aria-label="Language sheet: writing now — Python, C#, SQL, JavaScript, HTML, CSS. Learning now — C#, C++, Java, Rust, JavaScript, Lua, GDScript, Bash. The README carries what each one is for.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FAF7F0"/><stop offset="1" stop-color="#F3EEE3"/>
@@ -7,13 +7,13 @@
       <path d="M0 80H80" fill="none" stroke="#DFD5BF" stroke-width="1"/>
       <path d="M0 16H80M0 32H80M0 48H80M0 64H80" fill="none" stroke="#EBE3D1" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip"><rect width="880" height="290" rx="14"/></clipPath>
+    <clipPath id="clip"><rect width="880" height="302" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#clip)">
-    <rect width="880" height="290" fill="url(#bg)"/>
-    <g opacity="0.6"><rect x="0" y="0" width="880" height="290" fill="url(#grid)"/></g>
+    <rect width="880" height="302" fill="url(#bg)"/>
+    <g opacity="0.6"><rect x="0" y="0" width="880" height="302" fill="url(#grid)"/></g>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="289" rx="13.5" fill="none" stroke="#DED5C2"/>
+  <rect x="0.5" y="0.5" width="879" height="301" rx="13.5" fill="none" stroke="#DED5C2"/>
 
   <rect x="32" y="26" width="3" height="3" fill="#B45309"/>
   <text x="44" y="30" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.6" fill="#6B6558">LANGUAGES · BY HOW FAR THEY'VE GOT</text>
@@ -23,38 +23,40 @@
   <text x="32" y="62" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.2" fill="#B45309">WRITING NOW</text>
   <text x="420" y="62" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="1.4" fill="#8A8272">6</text>
   <text x="452" y="62" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.2" fill="#3F6212">LEARNING NOW</text>
-  <text x="848" y="62" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="1.4" fill="#8A8272">7</text>
+  <text x="848" y="62" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="1.4" fill="#8A8272">8</text>
 
-  <rect x="440" y="46" width="1" height="204" fill="#E4DBC8"/>
+  <rect x="440" y="46" width="1" height="220" fill="#E4DBC8"/>
 
   <text x="32" y="90" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Python</text>
   <text x="420" y="90" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Next Step Bot, and the scripts around it</text>
-  <text x="32" y="116" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">C#</text>
-  <text x="420" y="116" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Applications</text>
-  <text x="32" y="142" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">SQL</text>
-  <text x="420" y="142" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The bot's SQLite database</text>
-  <text x="32" y="168" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">JavaScript</text>
-  <text x="420" y="168" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's search and small interactions</text>
-  <text x="32" y="194" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">HTML</text>
-  <text x="420" y="194" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's markup, written by hand</text>
-  <text x="32" y="220" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">CSS</text>
-  <text x="420" y="220" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's styles and both themes</text>
+  <text x="32" y="114" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">C#</text>
+  <text x="420" y="114" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Applications</text>
+  <text x="32" y="138" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">SQL</text>
+  <text x="420" y="138" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The bot's SQLite database</text>
+  <text x="32" y="162" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">JavaScript</text>
+  <text x="420" y="162" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's search and small interactions</text>
+  <text x="32" y="186" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">HTML</text>
+  <text x="420" y="186" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's markup, written by hand</text>
+  <text x="32" y="210" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">CSS</text>
+  <text x="420" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site's styles and both themes</text>
   <text x="452" y="90" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">C#</text>
   <text x="840" y="90" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Also above; still learning it properly</text>
-  <text x="452" y="116" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">C++</text>
-  <text x="840" y="116" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning it now</text>
-  <text x="452" y="142" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Java</text>
-  <text x="840" y="142" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning it now</text>
-  <text x="452" y="168" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Rust</text>
-  <text x="840" y="168" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">For applications; early</text>
-  <text x="452" y="194" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Lua</text>
-  <text x="840" y="194" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Roblox scripting</text>
-  <text x="452" y="220" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">GDScript</text>
-  <text x="840" y="220" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Everworks is designed on Godot</text>
-  <text x="452" y="246" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Bash</text>
-  <text x="840" y="246" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning the shell</text>
+  <text x="452" y="114" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">C++</text>
+  <text x="840" y="114" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning it now</text>
+  <text x="452" y="138" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Java</text>
+  <text x="840" y="138" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning it now</text>
+  <text x="452" y="162" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Rust</text>
+  <text x="840" y="162" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">For applications; early</text>
+  <text x="452" y="186" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">JavaScript</text>
+  <text x="840" y="186" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">The site, and still learning it</text>
+  <text x="452" y="210" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Lua</text>
+  <text x="840" y="210" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Roblox scripting</text>
+  <text x="452" y="234" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">GDScript</text>
+  <text x="840" y="234" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Everworks is designed on Godot</text>
+  <text x="452" y="258" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1" fill="#12161C">Bash</text>
+  <text x="840" y="258" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="0.6" fill="#49433A">Learning the shell</text>
 
-  <rect x="32" y="256" width="816" height="1" fill="#E4DBC8"/>
-  <text x="32" y="272" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.4" fill="#8A8272">A LANGUAGE MOVES UP WHEN SOMETHING REAL EXISTS · NOT WHEN A TUTORIAL ENDS</text>
-  <text x="848" y="272" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.4" fill="#8A8272">NEXT STEP STUDIOS</text>
+  <rect x="32" y="274" width="816" height="1" fill="#E4DBC8"/>
+  <text x="32" y="290" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.4" fill="#8A8272">A LANGUAGE MOVES UP WHEN SOMETHING REAL EXISTS · NOT WHEN A TUTORIAL ENDS</text>
+  <text x="848" y="290" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.4" fill="#8A8272">NEXT STEP STUDIOS</text>
 </svg>

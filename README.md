@@ -66,7 +66,7 @@ The method is the same every time: understand the thing, build the smallest vers
 | :-- | :-- |
 | **Who** | Candler Shaw — founder & operator |
 | **Studio** | Next Step Studios. Independent, one operator, contributors still being confirmed. Not a registered company. |
-| **Focus** | Python is the deepest; twelve languages in total, listed by tier below. |
+| **Focus** | Python is the deepest; everything else is listed by tier below. |
 | **Current** | Next Step Bot (local build) · Places Left Behind (engine work) · Everworks (design stage) |
 | **Available** | Not for hire. Not for freelance. |
 
@@ -225,13 +225,13 @@ It is a small studio on purpose. People help where they can — art, testing, op
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg">
-    <img src="./assets/langs-light.svg" alt="Language sheet: writing now — Python, C#, SQL, JavaScript, HTML and CSS; learning now — C#, C++, Java, Rust, Lua, GDScript and Bash." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg?v=2026-12">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg?v=2026-12">
+    <img src="./assets/langs-light.svg?v=2026-12" alt="Language sheet: writing now — Python, C#, SQL, JavaScript, HTML and CSS; learning now — C#, C++, Java, Rust, JavaScript, Lua, GDScript and Bash." width="880">
   </picture>
 </p>
 
-Twelve languages, two lists, and no claim that any of them is further along than it is. The first list is what I can sit down and write today; the second is what I'm learning now. C# is on both on purpose.
+Every language on the list, in two tiers, and no claim that any of them is further along than it is. The first list is what I can sit down and write today; the second is what I'm learning now. C# and JavaScript are on both on purpose.
 
 **Writing now**
 
@@ -252,6 +252,7 @@ Twelve languages, two lists, and no claim that any of them is further along than
 | **C++** | Learning it now. |
 | **Java** | Learning it now. |
 | **Rust** | Learning it now, for applications. |
+| **JavaScript** | I can write it, and I'm still learning it — the site is where it gets used. |
 | **Lua** | Learning it now, scripting in Roblox. |
 | **GDScript** | Learning it now; Everworks is designed on Godot, which uses it. |
 | **Bash** | Learning the shell. |
@@ -388,7 +389,7 @@ Every graphic is drawn on an 880-pixel canvas, which is roughly the width GitHub
 
 The banner carries the real studio mark. It is embedded as a data URI inside the SVG, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
 
-- **Weight:** about 71 KB for all ten SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images are the only third-party pictures left on it.
+- **Weight:** about 72 KB for all ten SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images are the only third-party pictures left on it.
 - **One palette:** amber and acid green on near-black and cream, and nothing else — no second accent system, no gradient.
 - **Fallbacks:** every informative image has alt text that states what it says, and the dividers are marked decorative with empty alt. The page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
@@ -411,7 +412,7 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
 
 <p align="center">
   <sub>Currently: Next Step Bot in local development · Places Left Behind in engine work · Everworks at design stage · the site is live · policies 2 current, 9 draft</sub><br>
-  <sub>Learning Python, one careful step at a time · Not available for hire</sub><br>
+  <sub>Learning in public, one careful step at a time · Not available for hire</sub><br>
   <sub>© 2026 Candler Shaw · built under the name Next Step Studios</sub><br>
   <sub>Last updated December 2026</sub>
 </p>
