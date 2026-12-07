@@ -84,9 +84,9 @@ The method is the same every time: understand the thing, build the smallest vers
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12">
-    <img src="./assets/board-light.svg?v=2026-12" alt="Project ledger: six rows matching the table below — Next Step Bot, Places Left Behind, the studio website, the policy documents, the Discord server and Everworks. The table carries each status in text." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12b">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12b">
+    <img src="./assets/board-light.svg?v=2026-12b" alt="Project ledger: six rows matching the table below — Next Step Bot, Places Left Behind, the studio website, the policy documents, the Discord server and Everworks. The table carries each status in text." width="880">
   </picture>
 </p>
 
