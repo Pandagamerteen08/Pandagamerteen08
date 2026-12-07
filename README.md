@@ -32,7 +32,7 @@
   <a href="#what-i-broke"><kbd>Build log</kbd></a> ·
   <a href="#straight-answers"><kbd>Answers</kbd></a> ·
   <a href="#next-step-studios"><kbd>Studio</kbd></a> ·
-  <a href="#tools-i-actually-use"><kbd>Stack</kbd></a> ·
+  <a href="#languages-and-tools"><kbd>Stack</kbd></a> ·
   <a href="#where-to-go-on-the-site"><kbd>Site map</kbd></a> ·
   <a href="#recent-writing"><kbd>Writing</kbd></a> ·
   <a href="#where-to-find-me"><kbd>Links</kbd></a> ·
@@ -47,7 +47,7 @@ I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-St
 
 Six things have my attention right now: a private Discord bot, a first-person game being built from scratch on the studio's own engine, the website that documents all of it, the policy set that keeps it honest, the Discord server the whole thing exists for, and a second game still at the design table. None of them is finished, and none of them is for sale.
 
-**Python is where I'm putting the hours**, and everything else — the web, the game engines, the 3D tools, the writing — is being picked up around it. That is why the work below is described by what actually runs rather than by what it is meant to do eventually.
+**Python is still the deepest** — the bot is the proof — with C#, Rust, C++, Java, Lua and GDScript being learned around it. The web side is already doing real work: the site is hand-written HTML and CSS with a little JavaScript, and the bot's data lives in SQLite. That is why the work below is described by what actually runs rather than by what it is meant to do eventually.
 
 The method is the same every time: understand the thing, build the smallest version that can be wrong, write down what broke, then take the next step smaller than I would like.
 
@@ -66,7 +66,7 @@ The method is the same every time: understand the thing, build the smallest vers
 | :-- | :-- |
 | **Who** | Candler Shaw — founder & operator |
 | **Studio** | Next Step Studios. Independent, one operator, contributors still being confirmed. Not a registered company. |
-| **Focus** | Python first: the bot, then the website and the documents around it. |
+| **Focus** | Python is the deepest; twelve languages in total, listed by tier below. |
 | **Current** | Next Step Bot (local build) · Places Left Behind (engine work) · Everworks (design stage) |
 | **Available** | Not for hire. Not for freelance. |
 
@@ -221,27 +221,49 @@ It is a small studio on purpose. People help where they can — art, testing, op
   <a href="https://next-step-studios-official.github.io/team"><img alt="Team" src="https://img.shields.io/badge/Read-Who%20contributes-8D99AB?style=flat-square&labelColor=16191F"></a>
 </p>
 
-## Tools I actually use
+## Languages and tools
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=dark&perline=8">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=light&perline=8">
-    <img src="https://skillicons.dev/icons?i=py,html,css,js,git,github,sqlite,blender&theme=dark&perline=8" alt="Python, HTML, CSS, JavaScript, Git, GitHub, SQLite, Blender" width="400">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg">
+    <img src="./assets/langs-light.svg" alt="Language sheet: writing now — Python, C#, SQL, JavaScript, HTML and CSS; learning now — C#, C++, Java, Rust, Lua, GDScript and Bash." width="880">
   </picture>
 </p>
 
-Two tiers only. Anything I have stopped using has been removed rather than left in to look wider than I am.
+Twelve languages, two lists, and no claim that any of them is further along than it is. The first list is what I can sit down and write today; the second is what I'm learning now. C# is on both on purpose.
 
-**Using now**
+**Writing now**
+
+| Language | What it is used for |
+| :-- | :-- |
+| **Python** | Next Step Bot, and the scripts around it. |
+| **C#** | Applications. |
+| **SQL** | The bot's SQLite database. |
+| **JavaScript** | The site's search and small interactions. |
+| **HTML** | The site's markup, written by hand. |
+| **CSS** | The site's styles, including both themes. |
+
+**Learning now**
+
+| Language | Where it has got to |
+| :-- | :-- |
+| **C#** | I can write it, and I'm still learning it properly. |
+| **C++** | Learning it now. |
+| **Java** | Learning it now. |
+| **Rust** | Learning it now, for applications. |
+| **Lua** | Learning it now, scripting in Roblox. |
+| **GDScript** | Learning it now; Everworks is designed on Godot, which uses it. |
+| **Bash** | Learning the shell. |
+
+**Tools**
 
 | Tool | What I do with it |
 | :-- | :-- |
-| **Python** | The language I'm learning properly. Scripts, small tools, and the Discord bot. |
 | **discord.py** | Slash commands, cogs and the event handling behind Next Step Bot. |
 | **SQLite** | Where the bot keeps its data. Small, local, easy to inspect. |
-| **HTML & CSS** | Hand-written, not generated. Layout, theming and the print styles on the site. |
 | **Astro 5** | The studio site: static pages, content collections, zero client framework. |
+| **Godot 4** | The engine Everworks is designed on; no project created yet. |
 | **Git & GitHub** | Version control, issues, and GitHub Pages for the site. |
 
 **On the bench this month**
@@ -250,9 +272,6 @@ Not a skills list — a record of what is open on the other monitor, and how far
 
 | Study | Why it is open | Where it has got to |
 | :-- | :-- | :-- |
-| **Python** | The language everything else hangs off | Scripts and the bot's cogs; reading other people's code without panicking |
-| **JavaScript & TypeScript** | The site's own source and its search | Reading it comfortably, writing it carefully — not yet fluently |
-| **Godot 4** | The engine Everworks is designed on | Learning the editor and GDScript; no project created yet |
 | **Blender** | 3D and PBR material work | Modelling, and the beginnings of materials; nothing published |
 | **Blockbench** | Low-poly and pixel-art models | Blocking out shapes; the studio's visual style starts here |
 | **GIMP** | Textures, icons, the unglamorous image work | Enough to stop outsourcing it |
@@ -363,17 +382,17 @@ For a privacy request, use the subject line **Privacy Request**, include your Di
 
 A note on how this page is built, because the constraints shaped it.
 
-GitHub strips scripts from READMEs, so the banner, the ledger, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
+GitHub strips scripts from READMEs, so the banner, the ledger, the language sheet, the typewriter tagline and the dividers are plain SVG files committed in [`assets/`](assets) — the movement is SMIL inside the file, which still plays inside a normal `<img>`. That is the whole trick, and it is why the page needs no third-party image host for its own identity.
 
 Every graphic is drawn on an 880-pixel canvas, which is roughly the width GitHub gives a README on a desktop. That is deliberate: an earlier version was drawn at 1200 and scaled down by the page, which shrank the smallest type to about six pixels and made the detail decorative. Now one SVG pixel is one CSS pixel, and the smallest label is 8px — still small, but meant to be read.
 
 The banner carries the real studio mark. It is embedded as a data URI inside the SVG, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
 
-- **Weight:** about 55 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images and the icon strip are the only third-party pictures left on it.
+- **Weight:** about 71 KB for all ten SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images are the only third-party pictures left on it.
 - **One palette:** amber and acid green on near-black and cream, and nothing else — no second accent system, no gradient.
 - **Fallbacks:** every informative image has alt text that states what it says, and the dividers are marked decorative with empty alt. The page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
-- **Nothing captured:** there are no screenshots on this page. The banner, the ledger and the tagline are drawn as SVG, and the projects are described in words until there is a real render worth publishing.
+- **Nothing captured:** there are no screenshots on this page. The banner, the ledger, the language sheet and the tagline are drawn as SVG, and the projects are described in words until there is a real render worth publishing.
 - **Type:** the SVGs ask for Space Grotesk and JetBrains Mono and fall back to the system's own UI and monospace faces, because a README image cannot fetch a font. The geometry leaves room for the widest fallback rather than assuming the nice one.
 
 <br>
