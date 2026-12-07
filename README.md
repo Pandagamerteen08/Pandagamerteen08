@@ -94,10 +94,10 @@ Six things, in order of how much of my week they take. The ledger above is the s
 
 | Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
-| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements, configuration and logging. Applications, tickets and configuration run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
+| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements and configuration. Applications, tickets and configuration run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
 | **[Places Left Behind](https://next-step-studios-official.github.io/projects/places-left-behind)** | `In development` | A first-person 3D exploration and mystery game — abandoned places, evidence, photographs, no combat — built from scratch on the studio's own engine rather than on an off-the-shelf one. The engine and its systems are the current work. There is no playable build, no release date and no storefront, and the studies on the project page are labelled concept art rather than screenshots. |
-| **[The studio website](https://next-step-studios-official.github.io)** | `Live · in development` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. Live and still being revised, so its own project page calls it in development — both are true. |
-| **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `2 current · 9 draft` | Eleven public documents: seven for the bot, four for the website. Two website documents are current at v1.0.0; the other nine are drafts, and the bot set is at v0.2.0. Published in full with version numbers, revision history and downloads. None claims legal review. |
+| **[The studio website](https://next-step-studios-official.github.io)** | `Live · in development` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. Live and still being revised, so [its own project page](https://next-step-studios-official.github.io/projects/this-website) calls it in development — both are true. |
+| **[Policy documentation](https://next-step-studios-official.github.io/policies)** | `2 current · 9 draft` | Eleven public documents: seven for the bot, four for the website. Two website documents are current at v1.0.0; the other nine are drafts, and the bot set is at v0.2.0. Published in full with version numbers, revision history and downloads. None claims legal review. |
 | **[The Discord server](https://discord.gg/vH5UFagYuE)** | `Active` | Channels, roles and a ticket flow for the community the studio is built around. Shaped slowly, in public, with the people already there. |
 | **[Everworks](https://next-step-studios-official.github.io/projects/everworks)** | `In development` | A 2D incremental management game where the interface is the game — no character, no world, every action in a panel. Registered and designed; no Godot project, build, screenshot or completed milestone yet, and the name is provisional. |
 
@@ -261,7 +261,7 @@ Not a skills list — a record of what is open on the other monitor, and how far
 
 A site with a page for almost everything is a maze. These six are the ones worth opening first, in the order most people want them.
 
-| Page | What is there | In six words |
+| Page | What is there | In five words |
 | :-- | :-- | :-- |
 | [`/projects`](https://next-step-studios-official.github.io/projects) | Six projects, each with its real state | Six projects, every status labelled |
 | [`/devlog`](https://next-step-studios-official.github.io/devlog) | The build record, newest first | The build record, mistakes included |
