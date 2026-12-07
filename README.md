@@ -84,17 +84,17 @@ The method is the same every time: understand the thing, build the smallest vers
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12b">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12b">
-    <img src="./assets/board-light.svg?v=2026-12b" alt="Project ledger: six rows matching the table below — Next Step Bot, Places Left Behind, the studio website, the policy documents, the Discord server and Everworks. The table carries each status in text." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12c">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12c">
+    <img src="./assets/board-light.svg?v=2026-12c" alt="Project ledger: six rows matching the table below — Next Step Bot, Places Left Behind, the studio website, the policy documents, the Discord server and Everworks. The table carries each status in text." width="880">
   </picture>
 </p>
 
-Six things, in order of how much of my week they take. The ledger above is the same six rows as the table below, so nothing is lost if images do not load.
+Six things, in order of how much of my week they take. The ledger above is the same six rows as the table below, so nothing is lost if images do not load. The site's project index also carries two entries that have not started; they are not here, because this page only describes work with something to show.
 
 | Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
-| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements, configuration and logging. Applications, tickets, config and logging run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
+| **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements, configuration and logging. Applications, tickets and configuration run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
 | **[Places Left Behind](https://next-step-studios-official.github.io/projects/places-left-behind)** | `In development` | A first-person 3D exploration and mystery game — abandoned places, evidence, photographs, no combat — built from scratch on the studio's own engine rather than on an off-the-shelf one. The engine and its systems are the current work. There is no playable build, no release date and no storefront, and the studies on the project page are labelled concept art rather than screenshots. |
 | **[The studio website](https://next-step-studios-official.github.io)** | `Live · in development` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. Live and still being revised, so its own project page calls it in development — both are true. |
 | **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `2 current · 9 draft` | Eleven public documents: seven for the bot, four for the website. Two website documents are current at v1.0.0; the other nine are drafts, and the bot set is at v0.2.0. Published in full with version numbers, revision history and downloads. None claims legal review. |
@@ -162,7 +162,7 @@ You cannot play it yet. There is no build to download, no store page, no wishlis
 
 <br>
 
-A 2D incremental management game where the entire game is the interface: you buy machines, research, produce objects, combine and evolve them, and watch the operation run. No character, no exploration, no combat.
+The design is a 2D incremental management game where the entire game is the interface — machines, research, objects, combinations and evolution, with no character, no exploration and no combat.
 
 It exists as a registered project and a written design, and nothing else — no Godot project, no build, no screenshot and no completed milestone, with the name still provisional. The [project page](https://next-step-studios-official.github.io/projects/everworks) says exactly that at the top.
 
@@ -267,7 +267,7 @@ A site with a page for almost everything is a maze. These six are the ones worth
 | [`/devlog`](https://next-step-studios-official.github.io/devlog) | The build record, newest first | The build record, mistakes included |
 | [`/policies`](https://next-step-studios-official.github.io/policies) | Eleven documents, numbered and labelled | Eleven documents, every one labelled |
 | [`/commands`](https://next-step-studios-official.github.io/commands) | What exists, what is unverified | Commands that exist, gaps marked |
-| [`/now`](https://next-step-studios-official.github.io/now) | What has attention this month | What has attention this month |
+| [`/now`](https://next-step-studios-official.github.io/now) | A dated snapshot of what is in progress | A dated snapshot, November 2026 |
 | [`/press`](https://next-step-studios-official.github.io/press) | The mark, the rules, the downloads | The mark, rules and downloads |
 
 <br>
@@ -300,7 +300,7 @@ Nothing here is written in advance. The cadence is small and it is the whole of 
 | :-- | :-- |
 | This README | When the work does. If a date in it looks old, nothing has changed — not that the page was abandoned. |
 | The contribution snake | Daily at 03:10 UTC, by the workflow in [`.github/workflows/snake.yml`](.github/workflows/snake.yml). |
-| The devlog | When there is something to say, usually within a day of the change, mistakes included. |
+| The devlog | When there is something to say — not on a schedule — mistakes included. |
 
 ## Recent writing
 
@@ -369,8 +369,8 @@ Every graphic is drawn on an 880-pixel canvas, which is roughly the width GitHub
 
 The banner carries the real studio mark. It is embedded as a data URI inside the SVG, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
 
-- **Weight:** about 53 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images and the icon strip are the only third-party pictures left on it.
-- **One palette:** amber and acid green here, and the same two tokens on the website, so there is no second accent system to keep in sync by eye.
+- **Weight:** about 55 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images and the icon strip are the only third-party pictures left on it.
+- **One palette:** amber and acid green on near-black and cream, and nothing else — no second accent system, no gradient.
 - **Fallbacks:** every informative image has alt text that states what it says, and the dividers are marked decorative with empty alt. The page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
 - **Nothing captured:** there are no screenshots on this page. The banner, the ledger and the tagline are drawn as SVG, and the projects are described in words until there is a real render worth publishing.
