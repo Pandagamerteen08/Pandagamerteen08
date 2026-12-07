@@ -43,11 +43,11 @@
 
 ## The short version
 
-I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-Studios-Official)** — an independent studio for games, tools and the software that connects them. One operator, a handful of friends who help when they can, and a lot of work that is better shown honestly than dressed up.
+I'm **Candler**, and I run **[Next Step Studios](https://github.com/Next-Step-Studios-Official)** — an independent studio for games, tools and the software that connects them. One operator, a small roster of helpers still being confirmed, and a lot of work that is better shown honestly than dressed up.
 
-Five things have my attention right now: a private Discord bot, a first-person game being built from scratch on the studio's own engine, the website that documents all of it, the policy set that keeps it honest, and the Discord server the whole thing exists for. Two of the five are live. None of them is finished, and none of them is for sale.
+Six things have my attention right now: a private Discord bot, a first-person game being built from scratch on the studio's own engine, the website that documents all of it, the policy set that keeps it honest, the Discord server the whole thing exists for, and a second game still at the design table. None of them is finished, and none of them is for sale.
 
-**Python is where I'm putting the hours**, and everything else — the web, the 3D tools, the writing — is being picked up around it. That is why the work below is described by what actually runs rather than by what it is meant to do eventually.
+**Python is where I'm putting the hours**, and everything else — the web, the game engines, the 3D tools, the writing — is being picked up around it. That is why the work below is described by what actually runs rather than by what it is meant to do eventually.
 
 The method is the same every time: understand the thing, build the smallest version that can be wrong, write down what broke, then take the next step smaller than I would like.
 
@@ -56,7 +56,7 @@ The method is the same every time: understand the thing, build the smallest vers
 
 **How I work**
 
-- **Small steps, written down.** Every change gets a devlog entry — what I tried, what broke, what I changed. The record is the point, not a marketing extra.
+- **Small steps, written down.** Most changes get a devlog entry — what I tried, what broke, what I changed. The record is the point, not a marketing extra.
 - **Say what runs.** A feature is described by what it does on a real machine, never by what it is meant to do eventually.
 - **Credit is not optional.** Anyone who contributes gets named once the roster is confirmed. Work that is not mine is linked, not reposted.
 
@@ -65,9 +65,9 @@ The method is the same every time: understand the thing, build the smallest vers
 |  |  |
 | :-- | :-- |
 | **Who** | Candler Shaw — founder & operator |
-| **Studio** | Next Step Studios. Independent, one operator, a few credited helpers. Not a registered company. |
+| **Studio** | Next Step Studios. Independent, one operator, contributors still being confirmed. Not a registered company. |
 | **Focus** | Python first: the bot, then the website and the documents around it. |
-| **Current** | Next Step Bot (local build) · Places Left Behind (engine work) |
+| **Current** | Next Step Bot (local build) · Places Left Behind (engine work) · Everworks (design stage) |
 | **Available** | Not for hire. Not for freelance. |
 
 <br>
@@ -86,19 +86,20 @@ The method is the same every time: understand the thing, build the smallest vers
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12">
     <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12">
-    <img src="./assets/board-light.svg?v=2026-12" alt="Project ledger: Next Step Bot in development, Places Left Behind in development, studio website live, policy documents draft v0.2.0, Discord server active." width="880">
+    <img src="./assets/board-light.svg?v=2026-12" alt="Project ledger: six rows matching the table below — Next Step Bot, Places Left Behind, the studio website, the policy documents, the Discord server and Everworks. The table carries each status in text." width="880">
   </picture>
 </p>
 
-Five things, in order of how much of my week they take. The ledger above is the same five rows as the table below, so nothing is lost if images do not load.
+Six things, in order of how much of my week they take. The ledger above is the same six rows as the table below, so nothing is lost if images do not load.
 
 | Project | Status | Where it actually stands |
 | :-- | :-- | :-- |
 | **[Next Step Bot](https://next-step-studios-official.github.io/projects/next-step-bot)** | `In development` | Discord tooling for one server — staff applications, support tickets, announcements, configuration and logging. Applications, tickets, config and logging run against a local build on one real server, with verification ongoing. Moderation and ban appeals are planned. Transcripts exist as a workflow but are not verified end to end. Not installable, not listed anywhere, no release. |
 | **[Places Left Behind](https://next-step-studios-official.github.io/projects/places-left-behind)** | `In development` | A first-person 3D exploration and mystery game — abandoned places, evidence, photographs, no combat — built from scratch on the studio's own engine rather than on an off-the-shelf one. The engine and its systems are the current work. There is no playable build, no release date and no storefront, and the studies on the project page are labelled concept art rather than screenshots. |
-| **[The studio website](https://next-step-studios-official.github.io)** | `Live` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. |
-| **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `Drafts · v0.2.0` | Eleven public documents: seven for the bot, four for the website. Published in full with version numbers, revision history and downloads. None is in force, and none claims legal review. Writing them first was deliberate. |
+| **[The studio website](https://next-step-studios-official.github.io)** | `Live · in development` | Every route pre-rendered by Astro 5 into plain HTML. Projects, devlog, the full policy set, a command reference, downloads and a browser-side assistant. Hand-written CSS, self-hosted fonts, no accounts, no analytics, no third-party embeds. Live and still being revised, so its own project page calls it in development — both are true. |
+| **[Policy documentation](https://github.com/Next-Step-Studios-Official/bot-documentation)** | `2 current · 9 draft` | Eleven public documents: seven for the bot, four for the website. Two website documents are current at v1.0.0; the other nine are drafts, and the bot set is at v0.2.0. Published in full with version numbers, revision history and downloads. None claims legal review. |
 | **[The Discord server](https://discord.gg/vH5UFagYuE)** | `Active` | Channels, roles and a ticket flow for the community the studio is built around. Shaped slowly, in public, with the people already there. |
+| **[Everworks](https://next-step-studios-official.github.io/projects/everworks)** | `In development` | A 2D incremental management game where the interface is the game — no character, no world, every action in a panel. Registered and designed; no Godot project, build, screenshot or completed milestone yet, and the name is provisional. |
 
 <details>
 <summary><b>Why there are no personal repositories listed here</b></summary>
@@ -157,6 +158,17 @@ You cannot play it yet. There is no build to download, no store page, no wishlis
 </details>
 
 <details>
+<summary><b>What is Everworks?</b></summary>
+
+<br>
+
+A 2D incremental management game where the entire game is the interface: you buy machines, research, produce objects, combine and evolve them, and watch the operation run. No character, no exploration, no combat.
+
+It exists as a registered project and a written design, and nothing else — no Godot project, no build, no screenshot and no completed milestone, with the name still provisional. The [project page](https://next-step-studios-official.github.io/projects/everworks) says exactly that at the top.
+
+</details>
+
+<details>
 <summary><b>What data does the bot store about me?</b></summary>
 
 <br>
@@ -195,13 +207,13 @@ Because most of them have not been through a legal review, and calling them fina
 
 ## Next Step Studios
 
-**Founder & operator.** Next Step Studios is where the games, tools and experiments are meant to end up. Right now that is one Discord bot, one game in its engine phase, the website that documents both, and the policies that keep the whole thing honest.
+**Founder & operator.** Next Step Studios is where the games, tools and experiments are meant to end up. Right now that is one Discord bot, one game in its engine phase, a second game still being designed, the website that documents them, and the policies that keep the whole thing honest.
 
-It is a small studio on purpose. A few friends help — art, testing, opinions, the occasional "that doesn't work" — and everyone who contributes gets credited once the roster is confirmed. There is no staff page full of invented roles.
+It is a small studio on purpose. People help where they can — art, testing, opinions, the occasional "that doesn't work" — and nobody is credited until they have agreed to be. The team page says exactly who is confirmed today and labels everyone else as an example.
 
-- **What it is:** an independent studio for games and software, run by one person, helped by a few.
+- **What it is:** an independent studio for games and software, run by one person, with contributors credited only once they agree.
 - **What it is not:** a registered company, a team of employees, or a product with customers. Nothing here is for sale.
-- **Where it is going:** the bot and the website first, because they are the parts that can be built correctly today. The game is the long one, and it is the reason the studio exists.
+- **Where it is going:** the bot and the website first, because they are the parts that can be built correctly today. The games are the long ones, and they are the reason the studio exists.
 
 <p>
   <a href="https://next-step-studios-official.github.io/about"><img alt="About the studio" src="https://img.shields.io/badge/Read-About%20the%20studio-FFB020?style=flat-square&labelColor=16191F"></a>
@@ -240,6 +252,7 @@ Not a skills list — a record of what is open on the other monitor, and how far
 | :-- | :-- | :-- |
 | **Python** | The language everything else hangs off | Scripts and the bot's cogs; reading other people's code without panicking |
 | **JavaScript & TypeScript** | The site's own source and its search | Reading it comfortably, writing it carefully — not yet fluently |
+| **Godot 4** | The engine Everworks is designed on | Learning the editor and GDScript; no project created yet |
 | **Blender** | 3D and PBR material work | Modelling, and the beginnings of materials; nothing published |
 | **Blockbench** | Low-poly and pixel-art models | Blocking out shapes; the studio's visual style starts here |
 | **GIMP** | Textures, icons, the unglamorous image work | Enough to stop outsourcing it |
@@ -250,7 +263,7 @@ A site with a page for almost everything is a maze. These six are the ones worth
 
 | Page | What is there | In six words |
 | :-- | :-- | :-- |
-| [`/projects`](https://next-step-studios-official.github.io/projects) | All five projects, each with its real state | Five projects, each with real status |
+| [`/projects`](https://next-step-studios-official.github.io/projects) | Six projects, each with its real state | Six projects, every status labelled |
 | [`/devlog`](https://next-step-studios-official.github.io/devlog) | The build record, newest first | The build record, mistakes included |
 | [`/policies`](https://next-step-studios-official.github.io/policies) | Eleven documents, numbered and labelled | Eleven documents, every one labelled |
 | [`/commands`](https://next-step-studios-official.github.io/commands) | What exists, what is unverified | Commands that exist, gaps marked |
@@ -287,7 +300,7 @@ Nothing here is written in advance. The cadence is small and it is the whole of 
 | :-- | :-- |
 | This README | When the work does. If a date in it looks old, nothing has changed — not that the page was abandoned. |
 | The contribution snake | Daily at 03:10 UTC, by the workflow in [`.github/workflows/snake.yml`](.github/workflows/snake.yml). |
-| The devlog | With each change to the studio, on the day it happens, mistakes included. |
+| The devlog | When there is something to say, usually within a day of the change, mistakes included. |
 
 ## Recent writing
 
@@ -323,7 +336,7 @@ One person, one studio, and a deliberate limit on how many places I appear.
 | **Instagram** | [@nextstepstudiosofficial](https://www.instagram.com/nextstepstudiosofficial) | Studio updates and visual work. |
 | **X** | [@nextstepstudioo](https://x.com/nextstepstudioo) | Short updates. |
 | **TikTok** | [@next_step_studios](https://www.tiktok.com/@next_step_studios) | Short-form studio clips. |
-| **YouTube** | [Next Step Studios](https://www.youtube.com/channel/UCaZNwC-pgVxTDk654m7I33A) | Devlogs and longer-form work. |
+| **YouTube** | [Next Step Studios](https://www.youtube.com/channel/UCaZNwC-pgVxTDk654m7I33A) | The studio channel. Nothing published yet. |
 | **Facebook** | [Next Step Studios](https://www.facebook.com/share/1AHd4Ga2Kr/?mibextid=wwXIfr) | Studio page. |
 | **Roblox** | [Studio group](https://www.roblox.com/share/g/35922994) | Community group. |
 
@@ -358,7 +371,7 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
 
 - **Weight:** about 53 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images and the icon strip are the only third-party pictures left on it.
 - **One palette:** amber and acid green here, and the same two tokens on the website, so there is no second accent system to keep in sync by eye.
-- **Fallbacks:** every image has alt text that states what the image says, so the page reads correctly with images off or blocked.
+- **Fallbacks:** every informative image has alt text that states what it says, and the dividers are marked decorative with empty alt. The page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
 - **Nothing captured:** there are no screenshots on this page. The banner, the ledger and the tagline are drawn as SVG, and the projects are described in words until there is a real render worth publishing.
 - **Type:** the SVGs ask for Space Grotesk and JetBrains Mono and fall back to the system's own UI and monospace faces, because a README image cannot fetch a font. The geometry leaves room for the widest fallback rather than assuming the nice one.
@@ -378,7 +391,7 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
 </p>
 
 <p align="center">
-  <sub>Currently: Next Step Bot in local development · Places Left Behind in engine work · the site is live · policies at v0.2.0 draft</sub><br>
+  <sub>Currently: Next Step Bot in local development · Places Left Behind in engine work · Everworks at design stage · the site is live · policies 2 current, 9 draft</sub><br>
   <sub>Learning Python, one careful step at a time · Not available for hire</sub><br>
   <sub>© 2026 Candler Shaw · built under the name Next Step Studios</sub><br>
   <sub>Last updated December 2026</sub>
