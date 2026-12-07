@@ -33,6 +33,7 @@
   <a href="#straight-answers"><kbd>Answers</kbd></a> ·
   <a href="#next-step-studios"><kbd>Studio</kbd></a> ·
   <a href="#languages-and-tools"><kbd>Stack</kbd></a> ·
+  <a href="#off-the-clock"><kbd>Off clock</kbd></a> ·
   <a href="#where-to-go-on-the-site"><kbd>Site map</kbd></a> ·
   <a href="#recent-writing"><kbd>Writing</kbd></a> ·
   <a href="#where-to-find-me"><kbd>Links</kbd></a> ·
@@ -67,6 +68,7 @@ The method is the same every time: understand the thing, build the smallest vers
 | **Who** | Candler Shaw — founder & operator |
 | **Studio** | Next Step Studios. Independent, one operator, contributors still being confirmed. Not a registered company. |
 | **Focus** | Python is the deepest; everything else is listed by tier below. |
+| **Start with** | Next Step Bot, then Everworks — the two I would put in front of anyone. |
 | **Current** | Next Step Bot (local build) · Places Left Behind (engine work) · Everworks (design stage) |
 | **Available** | Not for hire. Not for freelance. |
 
@@ -265,6 +267,8 @@ Every language on the list, in two tiers, and no claim that any of them is furth
 | **SQLite** | Where the bot keeps its data. Small, local, easy to inspect. |
 | **Astro 5** | The studio site: static pages, content collections, zero client framework. |
 | **Godot 4** | The engine Everworks is designed on; no project created yet. |
+| **VS Code** | Where most of the code is written — Python, JSON, the bot's configuration. |
+| **Visual Studio** | C# work, when the language is not Python. |
 | **Git & GitHub** | Version control, issues, and GitHub Pages for the site. |
 
 **On the bench this month**
@@ -276,6 +280,24 @@ Not a skills list — a record of what is open on the other monitor, and how far
 | **Blender** | 3D and PBR material work | Modelling, and the beginnings of materials; nothing published |
 | **Blockbench** | Low-poly and pixel-art models | Blocking out shapes; the studio's visual style starts here |
 | **GIMP** | Textures, icons, the unglamorous image work | Enough to stop outsourcing it |
+
+## Off the clock
+
+The studio takes most of the week. This is the rest of it, kept short on purpose.
+
+|  |  |
+| :-- | :-- |
+| **Playing** | Roblox, Minecraft, single-player story games, multiplayer shooters, and management sims — the spreadsheet-with-a-map kind. |
+| **Listening** | Music. |
+| **Coding on** | A Windows laptop. |
+| **Spoken** | English, only. |
+| **Interested in** | Game development, web development, tools and automation, AI, security, and the low-level end of all of it. |
+
+**What I'm aiming at.** Aims, not promises — none of these has a date on it:
+
+- **Everworks, playable.** A build someone else can open, not a design document.
+- **Something posted.** The TikTok will be a mix: devlogs, gameplay, edits. It goes up when there is something worth putting up.
+- **A bigger team.** The roster stops reading "still being confirmed".
 
 ## Where to go on the site
 
