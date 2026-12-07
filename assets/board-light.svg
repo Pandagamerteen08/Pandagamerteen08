@@ -18,7 +18,7 @@
   <rect x="32" y="26" width="3" height="3" fill="#B45309"/>
   <text x="44" y="30" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.6" fill="#6B6558">PROJECT LEDGER</text>
   <rect x="182" y="26" width="566" height="1" fill="#E4DBC8"/>
-  <text x="848" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.2" fill="#8A8272">NOVEMBER 2026</text>
+  <text x="848" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="9" letter-spacing="2.2" fill="#8A8272">DECEMBER 2026</text>
 
   <text x="38" y="62" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8" letter-spacing="1.6" fill="#8A8272">#</text>
   <text x="62" y="62" font-family="'JetBrains Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="8" letter-spacing="1.8" fill="#8A8272">PROJECT</text>

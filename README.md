@@ -1,16 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-light.svg" alt="Profile sheet 001: Candler Shaw, founder and operator of Next Step Studios, GitHub handle Pandagamerteen08. Status: building in public. Not available for hire." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2026-12">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2026-12">
+    <img src="./assets/banner-light.svg?v=2026-12" alt="Profile sheet 001: Candler Shaw, founder and operator of Next Step Studios, GitHub handle Pandagamerteen08. Status: building in public. Not available for hire." width="880">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg">
-    <img src="./assets/typing-light.svg" alt="learning Python, building Next Step Studios, one careful step at a time" width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg?v=2026-12">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg?v=2026-12">
+    <img src="./assets/typing-light.svg?v=2026-12" alt="learning Python, building Next Step Studios, one careful step at a time" width="880">
   </picture>
 </p>
 
@@ -84,9 +84,9 @@ The method is the same every time: understand the thing, build the smallest vers
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg">
-    <img src="./assets/board-light.svg" alt="Project ledger: Next Step Bot in development, Places Left Behind in development, studio website live, policy documents draft v0.2.0, Discord server active." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/board-dark.svg?v=2026-12">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/board-light.svg?v=2026-12">
+    <img src="./assets/board-light.svg?v=2026-12" alt="Project ledger: Next Step Bot in development, Places Left Behind in development, studio website live, policy documents draft v0.2.0, Discord server active." width="880">
   </picture>
 </p>
 
@@ -111,7 +111,7 @@ I keep a few personal experiments on this account. They are not featured, linked
 
 ## What I broke
 
-The devlog is more useful when it records the mistakes than the features. Three entries from this month, in one line each:
+The devlog is more useful when it records the mistakes than the features. Three entries from November, in one line each:
 
 | Date | What was wrong | What it cost to fix |
 | :-- | :-- | :-- |
@@ -244,21 +244,6 @@ Not a skills list — a record of what is open on the other monitor, and how far
 | **Blockbench** | Low-poly and pixel-art models | Blocking out shapes; the studio's visual style starts here |
 | **GIMP** | Textures, icons, the unglamorous image work | Enough to stop outsourcing it |
 
-## Visual work, not yet
-
-A gallery built for real renders, plus the screenshot slots the project pages still need. Every row below is a slot, not a claim — there are no mock-ups pretending to be screenshots on this page.
-
-| Slot | Subject | State |
-| :-- | :-- | :-- |
-| 3D · 01 | PBR material study — worn painted metal | `No render yet` |
-| 3D · 02 | Low-poly prop set — studio kitbash | `No render yet` |
-| 3D · 03 | Lighting study — single-source interior | `No render yet` |
-| UI · 01 | Next Step Bot — ticket panel and staff review flow | `Awaiting screenshot` |
-| UI · 02 | Studio website — home page, dark theme | `Awaiting screenshot` |
-| UI · 03 | Studio website — policy page and command reference | `Awaiting screenshot` |
-
-When these fill in, each row gets the image, the tool used, and the honest note about what is wrong with it.
-
 ## Where to go on the site
 
 A site with a page for almost everything is a maze. These six are the ones worth opening first, in the order most people want them.
@@ -282,32 +267,7 @@ A site with a page for almost everything is a maze. These six are the ones worth
   </picture>
 </p>
 
-## GitHub, in numbers
-
-<details>
-<summary><b>Stats, top languages and the contribution snake</b></summary>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/Pandagamerteen08">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=FFB020&icon_color=B6F542&text_color=C9D3E0&include_all_commits=true&count_private=false">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=B45309&icon_color=4D7C0F&text_color=333E4F&include_all_commits=true&count_private=false">
-      <img alt="GitHub statistics for Pandagamerteen08: stars, commits, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=Pandagamerteen08&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=FFB020&icon_color=B6F542&text_color=C9D3E0&include_all_commits=true&count_private=false" width="470">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Pandagamerteen08">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=0B0D12&title_color=FFB020&text_color=C9D3E0&langs_count=6">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=B45309&text_color=333E4F&langs_count=6">
-      <img alt="Languages by repository, as counted by GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandagamerteen08&layout=compact&hide_border=true&bg_color=0B0D12&title_color=FFB020&text_color=C9D3E0&langs_count=6" width="420">
-    </picture>
-  </a>
-</p>
+## The contribution graph
 
 <p align="center">
   <picture>
@@ -317,13 +277,11 @@ A site with a page for almost everything is a maze. These six are the ones worth
   </picture>
 </p>
 
-<sub>Two cards come from a third-party service; the snake is generated by the workflow in this repository. If one does not load, the real numbers are always at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08) — nothing important lives only in a card.</sub>
-
-</details>
+This is the one thing on the page that updates itself: the workflow in [`.github/workflows/snake.yml`](.github/workflows/snake.yml) redraws it from the contribution data every day. Nothing else is compressed into a card — the repositories, the history and the detail behind the squares are at [github.com/Pandagamerteen08](https://github.com/Pandagamerteen08), where they cannot go stale.
 
 ## How this page is kept
 
-Nothing here updates itself, and nothing here is written in advance. The cadence is small and it is the whole of it:
+Nothing here is written in advance. The cadence is small and it is the whole of it:
 
 | What | When it changes |
 | :-- | :-- |
@@ -398,10 +356,11 @@ Every graphic is drawn on an 880-pixel canvas, which is roughly the width GitHub
 
 The banner carries the real studio mark. It is embedded as a data URI inside the SVG, because a README image is not allowed to load any other file: no external references, no font downloads, no scripts. The mark sits on a cream plate deliberately — the artwork is black, and a black ninja on a near-black page is an invisible one.
 
-- **Weight:** about 53 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself.
+- **Weight:** about 53 KB for all eight SVGs, plus a 31 KB snake that regenerates daily. No JavaScript, no build step, no dependency for the page itself — the badge images and the icon strip are the only third-party pictures left on it.
 - **One palette:** amber and acid green here, and the same two tokens on the website, so there is no second accent system to keep in sync by eye.
 - **Fallbacks:** every image has alt text that states what the image says, so the page reads correctly with images off or blocked.
 - **Motion:** slow, non-flashing, and never the only way information is conveyed. The typewriter loops every nine seconds; the dividers drift on a fourteen-second cycle.
+- **Nothing captured:** there are no screenshots on this page. The banner, the ledger and the tagline are drawn as SVG, and the projects are described in words until there is a real render worth publishing.
 - **Type:** the SVGs ask for Space Grotesk and JetBrains Mono and fall back to the system's own UI and monospace faces, because a README image cannot fetch a font. The geometry leaves room for the widest fallback rather than assuming the nice one.
 
 <br>
@@ -422,5 +381,5 @@ The banner carries the real studio mark. It is embedded as a data URI inside the
   <sub>Currently: Next Step Bot in local development · Places Left Behind in engine work · the site is live · policies at v0.2.0 draft</sub><br>
   <sub>Learning Python, one careful step at a time · Not available for hire</sub><br>
   <sub>© 2026 Candler Shaw · built under the name Next Step Studios</sub><br>
-  <sub>Last updated November 2026</sub>
+  <sub>Last updated December 2026</sub>
 </p>
