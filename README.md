@@ -394,7 +394,7 @@ The studio accounts above are public. These are mine, and each one goes on the p
 | **CurseForge** | `YOUR-CURSEFORGE-LINK` |
 | **itch.io** | `YOUR-ITCH-LINK` |
 | **YouTube** | `YOUR-YOUTUBE-LINK` |
-| **TikTok** | `YOUR-TIKTOK-LINK` |
+| **TikTok** | `YOUR-TIKTOK-LINK` — devlogs, gameplay and edits |
 | **Reddit** | `YOUR-REDDIT-LINK` |
 | **Instagram** | Not public yet — personal accounts exist, none is public |
 
